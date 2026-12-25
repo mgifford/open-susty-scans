@@ -91,9 +91,13 @@ jobs:
 
       - name: Generate IF manifest
         if: steps.ctx.outputs.scan_url != ''
+        # The URL comes from the issue text, so pass it as a variable and never
+        # insert it into the script.
+        env:
+          SCAN_URL: ${{ steps.ctx.outputs.scan_url }}
         run: |
           node src/impact-framework/cli.js write-manifest \
-            --url "${{ steps.ctx.outputs.scan_url }}" \
+            --url "$SCAN_URL" \
             --output ./.tmp/impact-framework/manifest.yml
 
       - name: Run Impact Framework
