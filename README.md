@@ -134,6 +134,8 @@ The IF integration keeps two measurements separate:
 
 The feed carries these fields so the HTML dashboard can show the method and validation state. Legacy feed rows without `sciStatus` still render, labelled as unclassified legacy values whose source was not recorded. Run `npm test` for the parser and renderer regression tests.
 
+The reasoning and remaining limits are recorded in [docs/REFLECTION-2026-12-26.md](docs/REFLECTION-2026-12-26.md).
+
 Reports now separate guidance into:
 - Site-wide guidance grouped by origin (shared recommendations that can often be fixed once at template/platform level)
 - Page-specific guidance (exceptions and page-level follow-up items)
