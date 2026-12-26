@@ -127,7 +127,12 @@ npm run if:cli -- parse-result --result ./result.yml --feed ./reports/impact-fra
 npm run impact:build -- --feed ./reports/impact-framework/data.json --output ./reports/impact-framework/index.html --repo mgifford/open-susty-scans
 ```
 
-The IF integration normalizes output to `gCO2e` per page load. When IF output does not include a direct SCI value, the repo records operational carbon per page load as the normalized SCI-compatible value and notes that embodied carbon is treated as `0` for this webpage scan.
+The IF integration keeps two measurements separate:
+
+- **Modeled carbon estimate** — operational carbon per page load, falling back to estimated carbon when operational carbon is absent. `modeledEstimateMethod` and `modeledEstimateMethodLabel` record the method. Embodied carbon is treated as `0`. This is an estimate, not an SCI result.
+- **Source-reported SCI** — only a finite, non-negative `sci` number supplied by the IF output. `sciSource` records `if-output`, `sciRequiresValidation` is `true`, and the displayed value says "needs validation". A source-reported zero is kept and flagged, not treated as a conformant zero: SCI 1.1.0 requires operational and embodied terms, scope and a functional unit. When `sci` is absent, `sciStatus` is `not-calculated` and the display says "Not calculated", not `0`. Invalid values keep their raw value in `sciRawValue` and are marked `invalid`.
+
+The feed carries these fields so the HTML dashboard can show the method and validation state. Legacy feed rows without `sciStatus` still render, labelled as unclassified legacy values whose source was not recorded. Run `npm test` for the parser and renderer regression tests.
 
 Reports now separate guidance into:
 - Site-wide guidance grouped by origin (shared recommendations that can often be fixed once at template/platform level)
@@ -501,6 +506,7 @@ All features, bug fixes, documentation, and workflow changes in this repository 
 | Antigravity (Gemini 2.0 Pro) | WSG Success Criteria automation, premium HTML reporting, and best practice education modules | Development only — used interactively to implement custom WSG audits and educational reporting features |
 | GitHub Copilot Task Agent (Claude Sonnet / Anthropic) | CI workflow fixes: upgraded `actions/github-script` from v7 to v9 (Node.js 24) and guarded eco-ci display step to prevent false exit-code-1 errors | Development only — used via GitHub Copilot Task session |
 | GitHub Copilot Coding Agent (Claude / Anthropic) | Efficiency improvements: added `AbortSignal.timeout` to WSG guidelines fetch, cross-URL Green Web hostname cache, origin-level expected-files cache, and parallelized file availability checks | Development only — used via GitHub Copilot Coding Agent session |
+| DeepSeek Harness (deepseek-flash) | SCI reporting correction for issue #63: separated source-reported SCI from modeled carbon estimates, added validation states and tests, and updated the report wording | Development only — used interactively to implement and verify the change |
 
 ### Used at runtime
 
