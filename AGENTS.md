@@ -35,7 +35,7 @@ Agent-facing instructions for working in this repository.
 
 ## Testing and validation
 
-- There is no dedicated unit test suite yet.
+- Run the unit tests with `npm test`.
 - After code edits, run at least one realistic CLI scan and confirm all report outputs are produced.
 - For workflow changes, validate `.github/workflows/scan-and-publish.yml` logic and required environment variables.
 - Use focused checks on touched files before finishing, for example lint/type diagnostics if available in the editor.

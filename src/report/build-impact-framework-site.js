@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname } from "node:path";
+import { dirname, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { describeImpactMetrics } from "../impact-framework/result.js";
 
 function parseArgs(argv) {
   const out = {};
@@ -50,8 +52,9 @@ function safeReadJson(path) {
   }
 }
 
-function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
+export function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
   const rows = items.map((item) => {
+    const metrics = describeImpactMetrics(item);
     const issueLabel = item.issueNumber ? `#${item.issueNumber}` : "n/a";
     const runPath = item.issueNumber && item.runId
       ? `${baseUrl}reports/impact-framework/issue-${item.issueNumber}/${item.runId}/`
@@ -61,13 +64,13 @@ function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
     const resultUrl = runPath ? `${runPath}result.yml` : null;
 
     return `
-      <tr data-date="${htmlEscape(item.scannedAt)}" data-issue="${htmlEscape(String(item.issueNumber || 0))}" data-carbon="${htmlEscape(String(item.normalizedCarbonGrams || 0))}">
+      <tr data-date="${htmlEscape(item.scannedAt)}" data-issue="${htmlEscape(String(item.issueNumber || 0))}" data-carbon="${htmlEscape(String(metrics.modeledEstimate.value ?? 0))}">
         <td>${htmlEscape(issueLabel)}</td>
         <td><a href="${htmlEscape(item.issueUrl || "#")}">${htmlEscape(item.issueTitle || issueLabel)}</a></td>
         <td><a href="${htmlEscape(item.url || "#")}">${htmlEscape(item.url || "n/a")}</a></td>
         <td><time class="scan-date" datetime="${htmlEscape(item.scannedAt || "")}" tabindex="0">${htmlEscape(item.scannedAt || "n/a")}</time></td>
-        <td>${typeof item.normalizedCarbonGrams === "number" ? htmlEscape(`${item.normalizedCarbonGrams.toFixed(6)} gCO2e`) : "n/a"}</td>
-        <td>${typeof item.sciScore === "number" ? htmlEscape(`${item.sciScore.toFixed(6)} gCO2e`) : "n/a"}</td>
+        <td>${htmlEscape(metrics.modeledEstimate.display)}<span class="cell-note">Method: ${htmlEscape(metrics.modeledEstimate.methodDisplay)}</span></td>
+        <td>${htmlEscape(metrics.sci.display)}<span class="cell-note">${htmlEscape(metrics.note)}</span></td>
         <td>${typeof item.transferBytes === "number" ? htmlEscape(formatBytes(item.transferBytes)) : "n/a"}</td>
         <td>${item.greenWebHost === null || item.greenWebHost === undefined ? "n/a" : (item.greenWebHost ? "Yes" : "No")}</td>
         <td>${summaryUrl ? `<a href="${htmlEscape(summaryUrl)}">Summary</a> <a href="${htmlEscape(manifestUrl)}">Manifest</a> <a href="${htmlEscape(resultUrl)}">Result</a>` : "n/a"}</td>
@@ -110,6 +113,7 @@ function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
     th, td { text-align: left; padding: 0.6rem 0.55rem; border-bottom: 1px solid var(--border); vertical-align: top; }
     th { background: var(--bg); color: #2a3a36; }
     tbody tr:hover { background: #f0f7f4; }
+    .cell-note { display: block; color: var(--muted); font-size: 0.8125rem; font-weight: 400; margin-top: 0.25rem; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .sort-btn {
@@ -154,7 +158,8 @@ function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
     </nav>
     <h1>Impact Framework Reports</h1>
     <p class="subtitle">Green Software Foundation Impact Framework runs published from issue-driven scans.</p>
-    <p class="meta">Normalized to gCO2e per page load. When direct SCI output is unavailable, the page uses operational carbon as the SCI-compatible value with embodied carbon treated as 0.</p>
+    <p class="meta">Modeled carbon estimates use operational carbon per page load (falling back to estimated carbon) with embodied carbon treated as 0. They are not SCI results. SCI 1.1.0 requires operational and embodied terms, scope and a functional unit.</p>
+    <p class="meta">A source-reported SCI is shown only when IF output provides a numeric value, and it still needs validation. A source-reported zero is kept and flagged, not treated as a conformant zero.</p>
     <p class="meta">Last updated: ${htmlEscape(updatedAt || "n/a")}</p>
     <div class="table-wrapper">
       <table>
@@ -164,8 +169,8 @@ function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
             <th scope="col">Issue</th>
             <th scope="col">URL</th>
             <th scope="col"><button class="sort-btn" data-col="date">Date <span class="sort-icon" aria-hidden="true">↕</span></button></th>
-            <th scope="col"><button class="sort-btn" data-col="carbon">Carbon <span class="sort-icon" aria-hidden="true">↕</span></button></th>
-            <th scope="col">SCI</th>
+            <th scope="col"><button class="sort-btn" data-col="carbon">Modeled carbon estimate <span class="sort-icon" aria-hidden="true">↕</span></button></th>
+            <th scope="col">Source-reported SCI</th>
             <th scope="col">Transfer</th>
             <th scope="col">Green Host</th>
             <th scope="col">Artifacts</th>
@@ -281,4 +286,6 @@ function main() {
   console.log(JSON.stringify({ ok: true, items: items.length, output: args.output }, null, 2));
 }
 
-main();
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  main();
+}

@@ -33,6 +33,7 @@
     th, td { text-align: left; padding: 0.6rem 0.55rem; border-bottom: 1px solid var(--border); vertical-align: top; }
     th { background: var(--bg); color: #2a3a36; }
     tbody tr:hover { background: #f0f7f4; }
+    .cell-note { display: block; color: var(--muted); font-size: 0.8125rem; font-weight: 400; margin-top: 0.25rem; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .sort-btn {
@@ -77,7 +78,8 @@
     </nav>
     <h1>Impact Framework Reports</h1>
     <p class="subtitle">Green Software Foundation Impact Framework runs published from issue-driven scans.</p>
-    <p class="meta">Normalized to gCO2e per page load. When direct SCI output is unavailable, the page uses operational carbon as the SCI-compatible value with embodied carbon treated as 0.</p>
+    <p class="meta">Modeled carbon estimates use operational carbon per page load (falling back to estimated carbon) with embodied carbon treated as 0. They are not SCI results. SCI 1.1.0 requires operational and embodied terms, scope and a functional unit.</p>
+    <p class="meta">A source-reported SCI is shown only when IF output provides a numeric value, and it still needs validation. A source-reported zero is kept and flagged, not treated as a conformant zero.</p>
     <p class="meta">Last updated: 2026-04-22T00:00:00.000Z</p>
     <div class="table-wrapper">
       <table>
@@ -87,8 +89,8 @@
             <th scope="col">Issue</th>
             <th scope="col">URL</th>
             <th scope="col"><button class="sort-btn" data-col="date">Date <span class="sort-icon" aria-hidden="true">↕</span></button></th>
-            <th scope="col"><button class="sort-btn" data-col="carbon">Carbon <span class="sort-icon" aria-hidden="true">↕</span></button></th>
-            <th scope="col">SCI</th>
+            <th scope="col"><button class="sort-btn" data-col="carbon">Modeled carbon estimate <span class="sort-icon" aria-hidden="true">↕</span></button></th>
+            <th scope="col">Source-reported SCI</th>
             <th scope="col">Transfer</th>
             <th scope="col">Green Host</th>
             <th scope="col">Artifacts</th>

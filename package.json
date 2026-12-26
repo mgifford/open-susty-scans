@@ -10,7 +10,8 @@
     "pages:build": "node src/report/build-pages-site.js",
     "issue:comment": "node src/report/post-issue-comment.js",
     "if:cli": "node src/impact-framework/cli.js",
-    "impact:build": "node src/report/build-impact-framework-site.js"
+    "impact:build": "node src/report/build-impact-framework-site.js",
+    "test": "node --test tests/*.test.mjs"
   },
   "engines": {
     "node": ">=24"
