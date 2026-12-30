@@ -40,7 +40,7 @@ You do not need to write code to make a meaningful impact on `open-susty-scans`:
 ### Prerequisites
 
 - **Git** (recent version)
-- **Node.js** and **npm** (an active LTS release, such as via `nvm` or `fnm`, if the project uses Node/npm scripts)
+- **Node.js 24+** and **npm** (see `engines` in `package.json`)
 - A **GitHub account** (to fork, open issues, and submit pull requests)
 
 ### Fork and Clone
@@ -49,19 +49,20 @@ You do not need to write code to make a meaningful impact on `open-susty-scans`:
 2. Clone your fork locally and add `upstream`:
 
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/open-susty-scans.git
+git clone https://github.com/<your-username>/open-susty-scans.git
 cd open-susty-scans
-git remote add upstream [https://github.com/mgifford/open-susty-scans.git](https://github.com/mgifford/open-susty-scans.git)
+git remote add upstream https://github.com/mgifford/open-susty-scans.git
 ```
 
 ### Install Dependencies and Run Locally
 
-1. Install dependencies (if a `package.json` and lockfile are present):
+1. Install dependencies and the Chrome build used by Puppeteer:
 
 ```bash
 node -v
 npm -v
 npm ci
+npx puppeteer browsers install chrome
 ```
 
 2. Inspect `package.json` and repository scripts/workflows to see available commands for linting, testing, building, and scanning:

@@ -138,7 +138,7 @@ The IF integration keeps two measurements separate:
 - **Modeled carbon estimate** — operational carbon per page load, falling back to estimated carbon when operational carbon is absent. `modeledEstimateMethod` and `modeledEstimateMethodLabel` record the method. Embodied carbon is treated as `0`. This is an estimate, not an SCI result.
 - **Source-reported SCI** — only a finite, non-negative `sci` number supplied by the IF output. `sciSource` records `if-output`, `sciRequiresValidation` is `true`, and the displayed value says "needs validation". A source-reported zero is kept and flagged, not treated as a conformant zero: SCI 1.1.0 requires operational and embodied terms, scope and a functional unit. When `sci` is absent, `sciStatus` is `not-calculated` and the display says "Not calculated", not `0`. Invalid values keep their raw value in `sciRawValue` and are marked `invalid`.
 
-The feed carries these fields so the HTML dashboard can show the method and validation state. Legacy feed rows without `sciStatus` still render, labelled as unclassified legacy values whose source was not recorded. Run `npm test` for the parser and renderer regression tests.
+The feed carries these fields so the HTML dashboard can show the method and validation state. Legacy feed rows without `sciStatus` still render, labelled as unclassified legacy values whose source was not recorded. Run `npm test` for the regression and security test suite.
 
 The reasoning and remaining limits are recorded in [docs/REFLECTION-2026-12-26.md](docs/REFLECTION-2026-12-26.md).
 
@@ -450,6 +450,9 @@ For this repository, expected URL:
 - `workflow_dispatch` issue URLs are validated and normalized by
   `scripts/resolve-issue-input.js`, then passed to shell steps through `env`
   variables rather than interpolated into scripts.
+
+The 2026-12-30 security and workflow repair is recorded in
+[docs/REFLECTION-2026-12-30-security-workflow-repair.md](docs/REFLECTION-2026-12-30-security-workflow-repair.md).
 
 ## Scope
 
