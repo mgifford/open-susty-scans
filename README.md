@@ -51,6 +51,12 @@ Issue template path:
 npm install
 ```
 
+Install the Chrome build used by Puppeteer:
+
+```bash
+npx puppeteer browsers install chrome
+```
+
 ## Run
 
 From a plain URL list file:

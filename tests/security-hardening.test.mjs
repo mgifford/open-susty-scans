@@ -211,3 +211,23 @@ test("workflow run blocks do not interpolate user-controlled dispatch inputs or 
     }
   }
 });
+
+test("scan workflows install Chrome and the IF workflow verifies its result file", () => {
+  for (const file of ["scan-and-publish.yml", "scan-issue-queue.yml"]) {
+    const workflow = yaml.load(readFileSync(new URL(`../.github/workflows/${file}`, import.meta.url), "utf8"));
+    const steps = Object.values(workflow.jobs).flatMap((job) => job.steps || []);
+    assert.ok(steps.some((step) => step.run === "npx puppeteer browsers install chrome"), `${file} must install Chrome`);
+  }
+
+  const workflow = yaml.load(
+    readFileSync(new URL("../.github/workflows/impact-framework-scan.yml", import.meta.url), "utf8")
+  );
+  const steps = Object.values(workflow.jobs).flatMap((job) => job.steps || []);
+  const installStep = steps.find((step) => step.name === "Install Impact Framework CLI and plugins");
+  const browserStep = steps.find((step) => step.name === "Install Chrome for IF webpage plugins");
+  const runStep = steps.find((step) => step.name === "Run Impact Framework");
+  assert.match(installStep.run, /npm install -g .*@tngtech\/if-webpage-plugins/);
+  assert.match(browserStep.run, /@tngtech\/if-webpage-plugins\/node_modules\/puppeteer\/install\.mjs/);
+  assert.match(runStep.run, /test -s \.\/\.tmp\/impact-framework\/result\.yml/);
+  assert.equal(runStep["continue-on-error"], true);
+});

@@ -33,14 +33,13 @@ jobs:
       - name: Install repository dependencies
         run: npm ci
 
-      - name: Install Impact Framework CLI
-        run: npm install -g @grnsft/if
+      - name: Install Impact Framework CLI and plugins
+        # Plugins must be in the same global module tree as the globally
+        # installed if-run CLI, because ESM resolution does not use NODE_PATH.
+        run: npm install -g @grnsft/if @grnsft/if-plugins @tngtech/if-webpage-plugins js-yaml
 
-      - name: Install Impact Framework plugins
-        run: npm install --no-save @grnsft/if-plugins @tngtech/if-webpage-plugins js-yaml
-
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
+      - name: Install Chrome for IF webpage plugins
+        run: node "$(npm root -g)/@tngtech/if-webpage-plugins/node_modules/puppeteer/install.mjs"
 
       - name: Extract issue scan context
         id: ctx
@@ -106,6 +105,8 @@ jobs:
         continue-on-error: true
         run: |
           if-run --manifest ./.tmp/impact-framework/manifest.yml --output ./.tmp/impact-framework/result.yml
+          # if-run can log a plugin initialization error and still exit 0.
+          test -s ./.tmp/impact-framework/result.yml
 
       - name: Handle IF execution failure
         if: steps.ifrun.outcome == 'failure'
