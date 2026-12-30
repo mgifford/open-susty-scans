@@ -4,6 +4,7 @@ import { dirname, resolve } from "node:path";
 import { buildImpactFrameworkManifest, renderImpactFrameworkManifest } from "./manifest.js";
 import { extractIssueContextFromEvent } from "./issue.js";
 import { parseImpactFrameworkResult, renderImpactFrameworkIssueComment, updateImpactDataFeed } from "./result.js";
+import { validatePublicUrl } from "../intake/public-url.js";
 
 function parseArgs(argv) {
   const [command, ...rest] = argv;
@@ -101,10 +102,18 @@ function appendGithubOutputs(path, values) {
   writeFileSync(path, `${lines.join("\n")}\n`, { encoding: "utf8", flag: "a" });
 }
 
-function commandExtractContext(args) {
+async function commandExtractContext(args) {
   ensureArg("--event-path", args.eventPath);
   const event = JSON.parse(readFileSync(resolve(args.eventPath), "utf8"));
   const context = extractIssueContextFromEvent(event);
+
+  if (context.scanUrl) {
+    const urlCheck = await validatePublicUrl(context.scanUrl);
+    if (!urlCheck.valid) {
+      console.error(`[security] Rejecting scan URL: ${urlCheck.reason}`);
+      context.scanUrl = "";
+    }
+  }
 
   if (args.output) {
     writeFile(resolve(args.output), JSON.stringify(context, null, 2) + "\n");
@@ -123,9 +132,14 @@ function commandExtractContext(args) {
   console.log(JSON.stringify(context, null, 2));
 }
 
-function commandWriteManifest(args) {
+async function commandWriteManifest(args) {
   ensureArg("--url", args.url);
   ensureArg("--output", args.output);
+
+  const urlCheck = await validatePublicUrl(args.url);
+  if (!urlCheck.valid) {
+    throw new Error(`Refusing to write manifest for a non-public URL: ${urlCheck.reason}`);
+  }
 
   const manifest = buildImpactFrameworkManifest({ url: args.url });
   const rendered = renderImpactFrameworkManifest(manifest);
@@ -163,15 +177,15 @@ function commandParseResult(args) {
   console.log(JSON.stringify(summary, null, 2));
 }
 
-function main() {
+async function main() {
   const args = parseArgs(process.argv.slice(2));
 
   switch (args._) {
     case "extract-context":
-      commandExtractContext(args);
+      await commandExtractContext(args);
       break;
     case "write-manifest":
-      commandWriteManifest(args);
+      await commandWriteManifest(args);
       break;
     case "parse-result":
       commandParseResult(args);
@@ -181,4 +195,7 @@ function main() {
   }
 }
 
-main();
+main().catch((error) => {
+  console.error(error instanceof Error ? error.message : String(error));
+  process.exit(1);
+});

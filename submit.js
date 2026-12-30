@@ -142,6 +142,30 @@ export async function createGitHubIssue(scanTitle, urls) {
   return `https://github.com/${owner}/${repo}/issues/new?title=${encodedTitle}${bodyParam}`;
 }
 
+export function renderScanSuccessMessage(container, scanTitle, githubUrl) {
+  const doc = container.ownerDocument;
+
+  const redirectMessage = doc.createElement("p");
+  redirectMessage.textContent = "Redirecting to GitHub to create your scan request…";
+
+  const titleMessage = doc.createElement("p");
+  titleMessage.append("You will be able to review and submit the issue with title: ");
+  const titleText = doc.createElement("strong");
+  titleText.textContent = `SCAN: ${scanTitle}`;
+  titleMessage.append(titleText);
+
+  const fallbackMessage = doc.createElement("p");
+  fallbackMessage.append("If you are not redirected, ");
+  const fallbackLink = doc.createElement("a");
+  fallbackLink.href = githubUrl;
+  fallbackLink.target = "_blank";
+  fallbackLink.rel = "noopener noreferrer";
+  fallbackLink.textContent = "click here";
+  fallbackMessage.append(fallbackLink, ".");
+
+  container.replaceChildren(redirectMessage, titleMessage, fallbackMessage);
+}
+
 // Initialize form
 function initForm() {
   const form = document.getElementById("scan-form");
@@ -275,11 +299,7 @@ function initForm() {
 
     try {
       const githubUrl = await createGitHubIssue(scanTitle, accepted);
-      successDiv.innerHTML = `
-        <p>Redirecting to GitHub to create your scan request…</p>
-        <p>You will be able to review and submit the issue with title: <strong>SCAN: ${scanTitle}</strong></p>
-        <p>If you are not redirected, <a href="${githubUrl}" target="_blank" rel="noopener noreferrer">click here</a>.</p>
-      `;
+      renderScanSuccessMessage(successDiv, scanTitle, githubUrl);
       successDiv.classList.add("visible");
       setTimeout(() => {
         window.location.href = githubUrl;

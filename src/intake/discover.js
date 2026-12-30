@@ -142,6 +142,9 @@ export async function fetchSitemapUrls(baseUrl, { maxSubSitemaps = 10 } = {}) {
 
   async function processSitemap(url, depth) {
     if (depth > 3 || visited.has(url)) return;
+    // robots.txt is site-controlled but must not redirect fetches to another
+    // origin or to a private address (the base URL was validated separately).
+    if (!isSameOrigin(url, origin)) return;
     visited.add(url);
     const xml = await fetchText(url);
     if (!xml) return;

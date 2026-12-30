@@ -3,9 +3,19 @@ import { resolve } from "node:path";
 import { dedupeUrls, loadUrlsFromFile, loadUrlsFromIssueBodyFile, parseIssueBodyForUrls } from "./intake/urls.js";
 import { fetchIssueBodyFromGitHubUrl } from "./intake/github.js";
 import { discoverUrls, extractBaseUrlFromTitle } from "./intake/discover.js";
+import { filterPublicUrls, MAX_SCAN_URLS, validatePublicUrl } from "./intake/public-url.js";
 import { fetchWsgGuidelines, indexGuidelinesByUrl } from "./wsg/client.js";
 import { scanUrls } from "./scan/lighthouse.js";
 import { buildReportBundle, writeReports } from "./report/generate.js";
+
+function reportRejectedUrls(rejected) {
+  for (const { url, reason } of rejected.slice(0, 20)) {
+    console.error(`[security] Skipping ${url}: ${reason}`);
+  }
+  if (rejected.length > 20) {
+    console.error(`[security] ${rejected.length - 20} additional URL(s) skipped.`);
+  }
+}
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
@@ -36,25 +46,47 @@ async function main() {
 
   scanTitle = scanTitle || issueDerivedTitle || "WSG Sustainability Scan";
 
+  // Never let issue content or a URL list make a privileged runner probe
+  // loopback, private, link-local or otherwise non-public addresses.
+  urls = dedupeUrls(urls);
+  if (urls.length > MAX_SCAN_URLS) {
+    console.error(`[security] Limiting scan to the first ${MAX_SCAN_URLS} of ${urls.length} supplied URLs.`);
+    urls = urls.slice(0, MAX_SCAN_URLS);
+  }
+  const initialUrlCheck = await filterPublicUrls(urls);
+  reportRejectedUrls(initialUrlCheck.rejected);
+  urls = initialUrlCheck.accepted;
+
   // When no explicit URLs were provided, attempt automatic discovery from the
   // base URL embedded in the issue title (e.g. "SCAN: https://www.gsa.gov/"
   // or "SCAN: gsa.gov").
   if (urls.length === 0 && issueDerivedTitle) {
     const baseUrl = extractBaseUrlFromTitle(issueDerivedTitle);
     if (baseUrl) {
-      const discovered = await discoverUrls(baseUrl, issueBody);
-      urls = dedupeUrls(discovered);
-      // Fallback: if discovery returned nothing (e.g. site blocked crawlers or
-      // sitemap was empty), scan at least the base URL from the title itself.
-      if (urls.length === 0) {
-        console.error(`[discover] Discovery returned no URLs; falling back to base URL: ${baseUrl}`);
-        urls = [baseUrl];
+      const baseUrlCheck = await validatePublicUrl(baseUrl);
+      if (!baseUrlCheck.valid) {
+        console.error(`[security] Skipping discovery for ${baseUrl}: ${baseUrlCheck.reason}`);
+      } else {
+        const discovered = await discoverUrls(baseUrl, issueBody);
+        const discoveredUrlCheck = await filterPublicUrls(dedupeUrls(discovered));
+        reportRejectedUrls(discoveredUrlCheck.rejected);
+        urls = discoveredUrlCheck.accepted;
+        // Fallback: if discovery returned nothing (e.g. site blocked crawlers or
+        // sitemap was empty), scan at least the base URL from the title itself.
+        if (urls.length === 0) {
+          console.error(`[discover] Discovery returned no URLs; falling back to base URL: ${baseUrl}`);
+          urls = [baseUrl];
+        }
       }
     }
   }
 
   if (urls.length === 0) {
     throw new Error("No URLs were found. Use --urls-file, --issue-file, or --issue-url.");
+  }
+  if (urls.length > MAX_SCAN_URLS) {
+    console.error(`[security] Limiting scan to the first ${MAX_SCAN_URLS} of ${urls.length} URLs.`);
+    urls = urls.slice(0, MAX_SCAN_URLS);
   }
 
   const wsgData = await fetchWsgGuidelines();

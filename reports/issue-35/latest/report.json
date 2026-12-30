@@ -5836,7 +5836,7 @@
             "resourceType": "script",
             "requestCount": 1,
             "transferBytes": 3259,
-            "sampleUrl": "https://translate-pa.googleapis.com/v1/supportedLanguages?client=te&display_language=en-US&key=AIzaSyBWDj0QJvVIx8XOhRegXX5_SrRWxhT5Hs4&callback=callback",
+            "sampleUrl": "https://translate-pa.googleapis.com/v1/supportedLanguages?client=te&display_language=en-US&key=REDACTED&callback=callback",
             "greenCheck": {
               "hostname": "translate-pa.googleapis.com",
               "checked": true,
@@ -6808,7 +6808,7 @@
             "resourceType": "script",
             "requestCount": 1,
             "transferBytes": 3259,
-            "sampleUrl": "https://translate-pa.googleapis.com/v1/supportedLanguages?client=te&display_language=en-US&key=AIzaSyBWDj0QJvVIx8XOhRegXX5_SrRWxhT5Hs4&callback=callback",
+            "sampleUrl": "https://translate-pa.googleapis.com/v1/supportedLanguages?client=te&display_language=en-US&key=REDACTED&callback=callback",
             "greenCheck": {
               "hostname": "translate-pa.googleapis.com",
               "checked": true,

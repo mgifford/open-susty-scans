@@ -58,15 +58,18 @@ jobs:
 
       # ── Playwright visit-and-scroll scan ─────────────────────────────────
       - name: Run Playwright energy scan
+        env:
+          SCAN_URL: ${{ inputs.url || 'https://green-coding.io' }}
+          URLS_FILE: ${{ inputs.urls_file }}
         run: |
           mkdir -p .tmp/energy
-          if [ -n "${{ inputs.urls_file }}" ]; then
+          if [ -n "$URLS_FILE" ]; then
             node scripts/scan-site.js \
-              --urls-file "${{ inputs.urls_file }}" \
+              --urls-file "$URLS_FILE" \
               --output .tmp/energy/scan-metrics.json
           else
             node scripts/scan-site.js \
-              --url "${{ inputs.url || 'https://green-coding.io' }}" \
+              --url "$SCAN_URL" \
               --output .tmp/energy/scan-metrics.json
           fi
 

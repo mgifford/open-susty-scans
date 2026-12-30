@@ -59,35 +59,34 @@ jobs:
       - name: Resolve issue context
         id: ctx
         shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REPOSITORY: ${{ github.repository }}
+          SERVER_URL: ${{ github.server_url }}
+          INPUT_ISSUE_URL: ${{ inputs.issue_url }}
         run: |
-          if [ "${{ github.event_name }}" = "issues" ]; then
-            echo "issue_number=${{ github.event.issue.number }}" >> "$GITHUB_OUTPUT"
-            echo "issue_url=${{ github.server_url }}/${{ github.repository }}/issues/${{ github.event.issue.number }}" >> "$GITHUB_OUTPUT"
+          if [ "$EVENT_NAME" = "issues" ]; then
+            {
+              echo "issue_number=$EVENT_ISSUE_NUMBER"
+              echo "issue_url=$SERVER_URL/$REPOSITORY/issues/$EVENT_ISSUE_NUMBER"
+            } >> "$GITHUB_OUTPUT"
           else
-            INPUT_ISSUE_URL="${{ inputs.issue_url }}"
-
-            # If issue_url is a plain number, expand it to a full URL
-            if [[ "$INPUT_ISSUE_URL" =~ ^[0-9]+$ ]]; then
-              PLAIN_NUM="$INPUT_ISSUE_URL"
-              INPUT_ISSUE_URL="https://github.com/${{ github.repository }}/issues/$PLAIN_NUM"
-            fi
-
-            # Parse issue_number from the URL
-            ISSUE_NUMBER=$(echo "$INPUT_ISSUE_URL" | sed -E 's|.*/issues/([0-9]+).*|\1|')
-
-            echo "issue_number=$ISSUE_NUMBER" >> "$GITHUB_OUTPUT"
-            echo "issue_url=$INPUT_ISSUE_URL" >> "$GITHUB_OUTPUT"
+            # Validates and normalizes the input before writing step outputs.
+            node scripts/resolve-issue-input.js
           fi
 
       - name: Run scan
         if: steps.ctx.outputs.issue_url
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_URL: ${{ steps.ctx.outputs.issue_url }}
+          ISSUE_NUMBER: ${{ steps.ctx.outputs.issue_number }}
         run: |
           mkdir -p .tmp/current-report
           npm run scan -- \
-            --issue-url "${{ steps.ctx.outputs.issue_url }}" \
-            --issue-number "${{ steps.ctx.outputs.issue_number }}" \
+            --issue-url "$ISSUE_URL" \
+            --issue-number "$ISSUE_NUMBER" \
             --output ./.tmp/current-report
 
       - name: Capture scan energy lap
@@ -102,6 +101,7 @@ jobs:
         env:
           REPO: ${{ github.repository }}
           RUN_ID: ${{ github.run_id }}
+          ISSUE_NUMBER: ${{ steps.ctx.outputs.issue_number }}
         run: |
           mkdir -p .tmp/site
           if [ -d ./reports ] || [ -f ./reports.html ]; then
@@ -114,13 +114,15 @@ jobs:
           node src/report/build-pages-site.js \
             --site-dir ./.tmp/site \
             --report-dir ./.tmp/current-report \
-            --issue-number "${{ steps.ctx.outputs.issue_number }}" \
+            --issue-number "$ISSUE_NUMBER" \
             --run-id "$RUN_ID" \
             --repo "$REPO" \
             --metadata-out ./.tmp/report-metadata.json
 
       - name: Commit published pages content to main
         if: steps.ctx.outputs.issue_url
+        env:
+          ISSUE_NUMBER: ${{ steps.ctx.outputs.issue_number }}
         run: |
           rm -rf ./reports
           mkdir -p ./reports
@@ -136,7 +138,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No pages changes to commit"
           else
-            git commit -m "Publish sustainability reports for issue #${{ steps.ctx.outputs.issue_number }}"
+            git commit -m "Publish sustainability reports for issue #$ISSUE_NUMBER"
             git pull --rebase origin main
             git push origin main
           fi
@@ -154,10 +156,11 @@ jobs:
         if: steps.ctx.outputs.issue_number
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ steps.ctx.outputs.issue_number }}
         run: |
-          gh issue close "${{ steps.ctx.outputs.issue_number }}" \
+          gh issue close "$ISSUE_NUMBER" \
             -R "${{ github.repository }}" \
-            || echo "WARNING: Failed to close issue #${{ steps.ctx.outputs.issue_number }}"
+            || echo "WARNING: Failed to close issue #$ISSUE_NUMBER"
 
       # ── Show Eco CI energy totals for this CI run ─────────────────────────
       - name: Display CI energy results

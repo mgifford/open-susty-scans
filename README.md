@@ -427,6 +427,24 @@ GitHub Pages URL pattern:
 For this repository, expected URL:
 - `https://mgifford.github.io/open-susty-scans/reports.html`
 
+## Security
+
+- Every scan target (including discovered pages) is checked before scanning: only
+  `http`/`https` URLs without embedded credentials are accepted, and hostnames
+  must resolve exclusively to globally routable addresses. Loopback, private,
+  link-local, multicast and reserved ranges are rejected. Explicit URL lists are
+  capped at 500 entries.
+- Sitemap discovery only fetches sitemap URLs on the original origin, including
+  sitemap index children.
+- Reports redact Google API key-shaped strings and values of sensitive query
+  parameters (`key`, `token`, `access_token`, `secret`, and similar) before JSON,
+  Markdown and HTML output is written. URLs remain useful for provenance, but
+  credential values are replaced with `REDACTED` or
+  `REDACTED_GOOGLE_API_KEY`.
+- `workflow_dispatch` issue URLs are validated and normalized by
+  `scripts/resolve-issue-input.js`, then passed to shell steps through `env`
+  variables rather than interpolated into scripts.
+
 ## Scope
 
 This project intentionally avoids accessibility-engine output and starts with performance/sustainability indicators, as requested.
@@ -509,6 +527,7 @@ All features, bug fixes, documentation, and workflow changes in this repository 
 | GitHub Copilot Task Agent (Claude Sonnet / Anthropic) | CI workflow fixes: upgraded `actions/github-script` from v7 to v9 (Node.js 24) and guarded eco-ci display step to prevent false exit-code-1 errors | Development only — used via GitHub Copilot Task session |
 | GitHub Copilot Coding Agent (Claude / Anthropic) | Efficiency improvements: added `AbortSignal.timeout` to WSG guidelines fetch, cross-URL Green Web hostname cache, origin-level expected-files cache, and parallelized file availability checks | Development only — used via GitHub Copilot Coding Agent session |
 | DeepSeek Harness (deepseek-flash) | SCI reporting correction for issue #63: separated source-reported SCI from modeled carbon estimates, added validation states and tests, and updated the report wording | Development only — used interactively to implement and verify the change |
+| DeepSeek Harness (deepseek-flash) | Security hardening: fixed CodeQL XSS and hostname checks, added server-side public URL validation, hardened workflow inputs, redacted secrets from reports, and updated the vulnerable `ws` dependency | Development only — used interactively to implement and verify the security fixes |
 
 ### Used at runtime
 

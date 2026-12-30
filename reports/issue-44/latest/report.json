@@ -20715,11 +20715,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1|input|text|wpname|username|required|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|text|wpname|username|required|no-pattern|no-minlength",
             "role": "form",
             "controlType": "text",
             "fieldName": "wpname",
-            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": true,
             "hasErrorMessagingHook": false,
@@ -20737,11 +20737,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1|input|password|wppassword|new-password|required|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|password|wppassword|new-password|required|no-pattern|no-minlength",
             "role": "form",
             "controlType": "password",
             "fieldName": "wppassword",
-            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": true,
             "hasErrorMessagingHook": false,
@@ -20759,11 +20759,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1|input|password|retype|new-password|required|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|password|retype|new-password|required|no-pattern|no-minlength",
             "role": "form",
             "controlType": "password",
             "fieldName": "retype",
-            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": true,
             "hasErrorMessagingHook": false,
@@ -20781,11 +20781,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1|input|email|email|email|optional|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|email|email|email|optional|no-pattern|no-minlength",
             "role": "form",
             "controlType": "email",
             "fieldName": "email",
-            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": true,
             "hasErrorMessagingHook": false,
@@ -20803,11 +20803,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1|input|text|realname|name|optional|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|text|realname|name|optional|no-pattern|no-minlength",
             "role": "form",
             "controlType": "text",
             "fieldName": "realname",
-            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=7fcb6cb00f353601e01e22943750d6e4&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:createaccount?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": false,
             "hasErrorMessagingHook": false,
@@ -20867,7 +20867,7 @@
           "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
           "description": "",
           "robots": "noindex,nofollow,max-image-preview:standard",
-          "canonical": "https://auth.miraheze.org/ufo50wiki/wiki/Special:CreateAccount?centralauthLoginToken=9896e31048654427d6d0fc55f7f88165&returnto=Main+Page&usesul3=1",
+          "canonical": "https://auth.miraheze.org/ufo50wiki/wiki/Special:CreateAccount?centralauthLoginToken=REDACTED&returnto=Main+Page&usesul3=1",
           "ogTitle": "Create account - UFO 50 Wiki",
           "ogDescription": "",
           "ogType": "website",
@@ -20988,7 +20988,7 @@
             "x-frame-options": "SAMEORIGIN",
             "x-served-by": "mw161.fsslc.wtnet",
             "x-xss-protection": "1; mode=block",
-            "xkey": "auth.miraheze.org/ufo50wiki/wiki/Special:CreateAccount?centralauthLoginToken=a0ca3fb5853a35380f9cf4d3d0292916&returnto=Main+Page&usesul3=1"
+            "xkey": "auth.miraheze.org/ufo50wiki/wiki/Special:CreateAccount?centralauthLoginToken=REDACTED&returnto=Main+Page&usesul3=1"
           },
           "vulnerableLibrariesAuditScore": null,
           "vulnerableLibraries": []
@@ -21871,11 +21871,11 @@
             "reusedFromCache": true
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=582d4e67881f287387be70cecf847348&usesul3=1|input|text|wpname|username|required|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|text|wpname|username|required|no-pattern|no-minlength",
             "role": "form",
             "controlType": "text",
             "fieldName": "wpname",
-            "formContext": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=582d4e67881f287387be70cecf847348&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": true,
             "hasErrorMessagingHook": false,
@@ -21893,11 +21893,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=582d4e67881f287387be70cecf847348&usesul3=1|input|password|wppassword|current-password|required|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|password|wppassword|current-password|required|no-pattern|no-minlength",
             "role": "form",
             "controlType": "password",
             "fieldName": "wppassword",
-            "formContext": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=582d4e67881f287387be70cecf847348&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": true,
             "hasErrorMessagingHook": false,
@@ -21915,11 +21915,11 @@
             "reusedFromCache": false
           },
           {
-            "signature": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=582d4e67881f287387be70cecf847348&usesul3=1|input|checkbox|wpremember|no-autocomplete|optional|no-pattern|no-minlength",
+            "signature": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1|input|checkbox|wpremember|no-autocomplete|optional|no-pattern|no-minlength",
             "role": "form",
             "controlType": "checkbox",
             "fieldName": "wpremember",
-            "formContext": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=582d4e67881f287387be70cecf847348&usesul3=1",
+            "formContext": "form|post|/ufo50wiki/wiki/special:userlogin?returnto=main+page&centralauthlogintoken=REDACTED&usesul3=1",
             "hasLabel": true,
             "hasValidationRule": false,
             "hasErrorMessagingHook": false,
@@ -21979,7 +21979,7 @@
           "viewport": "width=device-width,initial-scale=1,viewport-fit=cover",
           "description": "",
           "robots": "noindex,nofollow,max-image-preview:standard",
-          "canonical": "https://auth.miraheze.org/ufo50wiki/wiki/Special:UserLogin?centralauthLoginToken=8ab2e55996c7512680d074014605fbd7&returnto=Main+Page&usesul3=1",
+          "canonical": "https://auth.miraheze.org/ufo50wiki/wiki/Special:UserLogin?centralauthLoginToken=REDACTED&returnto=Main+Page&usesul3=1",
           "ogTitle": "Log in - UFO 50 Wiki",
           "ogDescription": "",
           "ogType": "website",
@@ -22100,7 +22100,7 @@
             "x-frame-options": "SAMEORIGIN",
             "x-served-by": "mw191.fsslc.wtnet",
             "x-xss-protection": "1; mode=block",
-            "xkey": "auth.miraheze.org/ufo50wiki/wiki/Special:UserLogin?centralauthLoginToken=0c98fdcfe27931df3c011d241a26d6d5&returnto=Main+Page&usesul3=1"
+            "xkey": "auth.miraheze.org/ufo50wiki/wiki/Special:UserLogin?centralauthLoginToken=REDACTED&returnto=Main+Page&usesul3=1"
           },
           "vulnerableLibrariesAuditScore": null,
           "vulnerableLibraries": []

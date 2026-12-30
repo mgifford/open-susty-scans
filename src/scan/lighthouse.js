@@ -8,8 +8,9 @@ const co2Model = new co2Factory({ model: "swd" });
 const GRID_AWARE_WEBSITES_URL = "https://www.thegreenwebfoundation.org/tools/grid-aware-websites/";
 
 export async function scanUrls(urls) {
+  const executablePath = await puppeteer.executablePath();
   const browser = await puppeteer.launch({
-    executablePath: puppeteer.executablePath(),
+    executablePath,
     headless: true,
     args: ["--no-sandbox", "--disable-gpu"]
   });
@@ -1424,13 +1425,7 @@ async function buildGridAwareAssessment({ browser, pageUrl, networkRequests = []
     );
 
     // Electricity Maps API calls visible in the Lighthouse network log
-    const electricityMapsRequests = networkRequests.filter((r) => {
-      try {
-        return new URL(r.url).hostname.endsWith("electricitymaps.com");
-      } catch {
-        return false;
-      }
-    }).length;
+    const electricityMapsRequests = networkRequests.filter((r) => isElectricityMapsUrl(r.url)).length;
 
     const detected =
       domSignals.hasGridAwareAttr ||
@@ -1487,5 +1482,14 @@ async function buildGridAwareAssessment({ browser, pageUrl, networkRequests = []
     };
   } finally {
     if (page) await page.close();
+  }
+}
+
+export function isElectricityMapsUrl(value) {
+  try {
+    const hostname = new URL(value).hostname.toLowerCase();
+    return hostname === "electricitymaps.com" || hostname.endsWith(".electricitymaps.com");
+  } catch {
+    return false;
   }
 }

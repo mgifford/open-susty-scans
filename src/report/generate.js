@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { analyzeDeadCodeFromLighthouse, analyzeModularizationFromLighthouse, analyzeNonCriticalResourcesFromLighthouse, analyzeRedundancyFromLighthouse, prioritizedFindingsFromLighthouse } from "../wsg/mapping.js";
+import { redactSecretsDeep } from "./redact-secrets.js";
 
 const WSG_PERFORMANCE_ENERGY_URL = "https://www.w3.org/TR/web-sustainability-guidelines/#set-goals-based-on-performance-and-energy-impact";
 const WSG_THIRD_PARTY_URL = "https://www.w3.org/TR/web-sustainability-guidelines/#give-third-parties-the-same-priority-as-first-parties-during-assessment";
@@ -3353,10 +3354,13 @@ export function writeReports(report, outputDir) {
   const mdPath = join(outputDir, "report.md");
   const htmlPath = join(outputDir, "report.html");
 
-  const markdown = renderMarkdown(report);
-  const html = renderHtml(report, markdown);
+  // Reports contain third-party request URLs from Lighthouse. Remove
+  // credential-shaped query values before they are committed and published.
+  const safeReport = redactSecretsDeep(report);
+  const markdown = renderMarkdown(safeReport);
+  const html = renderHtml(safeReport, markdown);
 
-  writeFileSync(jsonPath, JSON.stringify(report, null, 2) + "\n", "utf8");
+  writeFileSync(jsonPath, JSON.stringify(safeReport, null, 2) + "\n", "utf8");
   writeFileSync(mdPath, markdown + "\n", "utf8");
   writeFileSync(htmlPath, html, "utf8");
 

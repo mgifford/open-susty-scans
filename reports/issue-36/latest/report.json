@@ -4763,7 +4763,7 @@
         "domain": "maps.googleapis.com",
         "pageCount": 6,
         "totalTransferBytes": 1107365,
-        "exampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit"
+        "exampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit"
       },
       {
         "key": "script|www.barcelona.cat|/estatics-planol",
@@ -4790,7 +4790,7 @@
         "domain": "api.com-shi-va.barcelona.cat",
         "pageCount": 4,
         "totalTransferBytes": 2919443,
-        "exampleUrl": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK"
+        "exampleUrl": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED"
       },
       {
         "key": "script|mobile.com-shi-va.barcelona.cat|/assets",
@@ -4995,7 +4995,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 321498,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -6504,7 +6504,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 321498,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -6987,7 +6987,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 730670,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -7022,7 +7022,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 278523,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -7078,7 +7078,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
+            "url": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
             "transferSize": 186127,
             "resourceType": "script",
             "mimeType": "text/javascript",
@@ -7247,7 +7247,7 @@
             "urgency": "high",
             "estimatedSavingsBytes": 730670,
             "strategy": "Move this asset behind an explicit interaction, route boundary, or lazy-loading trigger.",
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "wsg": {
               "categoryId": "3",
               "categoryName": "Web Development",
@@ -12977,7 +12977,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 321496,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -14487,7 +14487,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 321496,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -14970,7 +14970,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 730853,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -15005,7 +15005,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 279005,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -15061,7 +15061,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
+            "url": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=ca&v=3.47&callback=vueGoogleMapsInit",
             "transferSize": 186125,
             "resourceType": "script",
             "mimeType": "text/javascript",
@@ -15230,7 +15230,7 @@
             "urgency": "high",
             "estimatedSavingsBytes": 730853,
             "strategy": "Move this asset behind an explicit interaction, route boundary, or lazy-loading trigger.",
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "wsg": {
               "categoryId": "3",
               "categoryName": "Web Development",
@@ -15558,7 +15558,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 185261,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=en&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=en&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -17096,7 +17096,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 185261,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=en&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=en&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -17579,7 +17579,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 727743,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -17614,7 +17614,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 276862,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -17670,7 +17670,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=en&v=3.47&callback=vueGoogleMapsInit",
+            "url": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=en&v=3.47&callback=vueGoogleMapsInit",
             "transferSize": 185237,
             "resourceType": "script",
             "mimeType": "text/javascript",
@@ -17839,7 +17839,7 @@
             "urgency": "high",
             "estimatedSavingsBytes": 727743,
             "strategy": "Move this asset behind an explicit interaction, route boundary, or lazy-loading trigger.",
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "wsg": {
               "categoryId": "3",
               "categoryName": "Web Development",
@@ -18164,7 +18164,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 295258,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=es&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=es&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -19699,7 +19699,7 @@
             "resourceType": "script",
             "requestCount": 5,
             "transferBytes": 295258,
-            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=es&v=3.47&callback=vueGoogleMapsInit",
+            "sampleUrl": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=es&v=3.47&callback=vueGoogleMapsInit",
             "greenCheck": {
               "hostname": "maps.googleapis.com",
               "checked": true,
@@ -20182,7 +20182,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 730177,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -20217,7 +20217,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "transferSize": 278524,
             "resourceType": "xhr",
             "mimeType": "application/json",
@@ -20273,7 +20273,7 @@
             "domain": "www.barcelona.cat"
           },
           {
-            "url": "https://maps.googleapis.com/maps/api/js?key=AIzaSyA1hYiZ1NN9YNkxQPWfVHYhI7hmS1JLlLI&libraries=places%2Cgeometry&language=es&v=3.47&callback=vueGoogleMapsInit",
+            "url": "https://maps.googleapis.com/maps/api/js?key=REDACTED&libraries=places%2Cgeometry&language=es&v=3.47&callback=vueGoogleMapsInit",
             "transferSize": 186027,
             "resourceType": "script",
             "mimeType": "text/javascript",
@@ -20442,7 +20442,7 @@
             "urgency": "high",
             "estimatedSavingsBytes": 730177,
             "strategy": "Move this asset behind an explicit interaction, route boundary, or lazy-loading trigger.",
-            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=1UWeUzjkmvYh93M14bl7JvnNwVkJSK",
+            "url": "https://api.com-shi-va.barcelona.cat/other_bus/lines/?RECORRIDO=0&access_token=REDACTED",
             "wsg": {
               "categoryId": "3",
               "categoryName": "Web Development",
