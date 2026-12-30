@@ -1,0 +1,84 @@
+name: open-susty-scans-impact-framework
+description: >-
+  Impact Framework manifest for reproducible webpage carbon estimation in
+  open-susty-scans.
+tags:
+  kind: webpage
+  complexity: low
+  category: sustainability-scan
+initialize:
+  plugins:
+    green-hosting:
+      path: '@tngtech/if-webpage-plugins'
+      method: GreenHosting
+    webpage-impact:
+      path: '@tngtech/if-webpage-plugins'
+      method: WebpageImpact
+      config:
+        url: https://civicactions.com/
+        scrollToBottom: false
+    co2js:
+      path: '@tngtech/if-webpage-plugins'
+      method: Co2js
+      config:
+        type: swd
+        version: 4
+execution:
+  command: >-
+    /opt/hostedtoolcache/node/24.24.0/x64/bin/node
+    /opt/hostedtoolcache/node/24.24.0/x64/bin/if-run --manifest
+    ./.tmp/impact-framework/manifest.yml --output
+    ./.tmp/impact-framework/result.yaml
+  environment:
+    if-version: 1.2.0
+    os: Ubuntu
+    os-version: 26.04.1 LTS
+    node-version: 24.24.0
+    date-time: 2026-12-30T09:50:11.975Z (UTC)
+    dependencies:
+      - '@tgwf/co2@0.16.9'
+      - chrome-launcher@1.2.1
+      - js-yaml@4.3.2
+      - lighthouse@13.4.1
+      - puppeteer@25.17.0
+  status: success
+tree:
+  children:
+    webpage:
+      pipeline:
+        observe:
+          - webpage-impact
+          - green-hosting
+        compute:
+          - co2js
+      inputs:
+        - timestamp: '2026-12-30T09:50:12.581Z'
+          duration: 5.425
+          options:
+            firstVisitPercentage: 0.9
+            returnVisitPercentage: 0.1
+          url: https://civicactions.com/
+          network/data/bytes: 473518
+          network/data/resources/bytes:
+            Document: 4102
+            Script: 323121
+            Image: 6057
+            Other: 4950
+            XHR: 135288
+          green-web-host: true
+      outputs:
+        - timestamp: '2026-12-30T09:50:12.581Z'
+          duration: 5.425
+          options:
+            firstVisitPercentage: 0.9
+            returnVisitPercentage: 0.1
+          url: https://civicactions.com/
+          network/data/bytes: 473518
+          network/data/resources/bytes:
+            Document: 4102
+            Script: 323121
+            Image: 6057
+            Other: 4950
+            XHR: 135288
+          green-web-host: true
+          estimated-carbon: 0.052

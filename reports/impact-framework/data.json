@@ -1,5 +1,29 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-22T00:00:00.000Z",
-  "items": []
+  "updatedAt": "2026-12-30T09:50:18.493Z",
+  "items": [
+    {
+      "issueNumber": 67,
+      "issueTitle": "SCAN: https://civicactions.com",
+      "issueUrl": "https://github.com/mgifford/open-susty-scans/issues/67",
+      "runId": "52724677466",
+      "url": "https://civicactions.com/",
+      "scannedAt": "2026-12-30T09:50:12.581Z",
+      "transferBytes": 473518,
+      "operationalCarbonGrams": 0.052,
+      "estimatedCarbonGrams": 0.052,
+      "sciScore": null,
+      "sciStatus": "not-calculated",
+      "sciSource": null,
+      "sciRequiresValidation": false,
+      "sciRawValue": null,
+      "usedDirectSciValue": false,
+      "normalizedCarbonGrams": 0.052,
+      "modeledEstimateGrams": 0.052,
+      "modeledEstimateMethod": "estimated-carbon",
+      "modeledEstimateMethodLabel": "estimated carbon per page load; operational and embodied terms not reported",
+      "greenWebHost": true,
+      "normalizationNote": "No source-reported SCI; SCI not calculated. Modeled carbon estimate: estimated carbon per page load; operational and embodied terms not reported. This is not an SCI result."
+    }
+  ]
 }
