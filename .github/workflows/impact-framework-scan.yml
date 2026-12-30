@@ -107,9 +107,9 @@ jobs:
           # Ubuntu 24.04 restricts the unprivileged user namespaces Chrome's
           # sandbox needs. Re-enable them rather than launching without a sandbox.
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
-          if-run --manifest ./.tmp/impact-framework/manifest.yml --output ./.tmp/impact-framework/result.yml
+          if-run --manifest ./.tmp/impact-framework/manifest.yml --output ./.tmp/impact-framework/result.yaml
           # if-run can log a plugin initialization error and still exit 0.
-          test -s ./.tmp/impact-framework/result.yml
+          test -s ./.tmp/impact-framework/result.yaml
 
       - name: Handle IF execution failure
         if: steps.ifrun.outcome == 'failure'
@@ -157,9 +157,9 @@ jobs:
           LATEST_DIR="./reports/impact-framework/issue-${ISSUE_NUMBER}/latest"
           mkdir -p "$RUN_DIR" "$LATEST_DIR"
           cp ./.tmp/impact-framework/manifest.yml "$RUN_DIR/manifest.yml"
-          cp ./.tmp/impact-framework/result.yml "$RUN_DIR/result.yml"
+          cp ./.tmp/impact-framework/result.yaml "$RUN_DIR/result.yaml"
           cp ./.tmp/impact-framework/manifest.yml "$LATEST_DIR/manifest.yml"
-          cp ./.tmp/impact-framework/result.yml "$LATEST_DIR/result.yml"
+          cp ./.tmp/impact-framework/result.yaml "$LATEST_DIR/result.yaml"
 
       - name: Parse IF result and update feed
         if: steps.ifrun.outcome == 'success'
@@ -176,7 +176,7 @@ jobs:
           FEED_URL="https://${OWNER}.github.io/${REPO_NAME}/reports/impact-framework/data.json"
 
           node src/impact-framework/cli.js parse-result \
-            --result ./.tmp/impact-framework/result.yml \
+            --result ./.tmp/impact-framework/result.yaml \
             --url "$SCAN_URL" \
             --issue-number "$ISSUE_NUMBER" \
             --issue-title "$ISSUE_TITLE" \
@@ -186,7 +186,7 @@ jobs:
             --summary-out ./.tmp/impact-framework/summary.json \
             --comment-out ./.tmp/impact-framework/comment.md \
             --manifest-url "${BASE_URL}/manifest.yml" \
-            --result-url "${BASE_URL}/result.yml" \
+            --result-url "${BASE_URL}/result.yaml" \
             --summary-url "${BASE_URL}/summary.json" \
             --feed-url "$FEED_URL"
 
@@ -223,7 +223,7 @@ jobs:
           name: impact-framework-issue-${{ github.event.issue.number }}-${{ github.run_id }}
           path: |
             ./.tmp/impact-framework/manifest.yml
-            ./.tmp/impact-framework/result.yml
+            ./.tmp/impact-framework/result.yaml
             ./.tmp/impact-framework/summary.json
           if-no-files-found: ignore
 

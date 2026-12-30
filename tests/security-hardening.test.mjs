@@ -226,9 +226,11 @@ test("scan workflows install Chrome and the IF workflow verifies its result file
   const installStep = steps.find((step) => step.name === "Install Impact Framework CLI and plugins");
   const browserStep = steps.find((step) => step.name === "Install Chrome for IF webpage plugins");
   const runStep = steps.find((step) => step.name === "Run Impact Framework");
+  const workflowText = readFileSync(new URL("../.github/workflows/impact-framework-scan.yml", import.meta.url), "utf8");
   assert.match(installStep.run, /npm install -g .*@tngtech\/if-webpage-plugins/);
   assert.match(browserStep.run, /@tngtech\/if-webpage-plugins\/node_modules\/puppeteer\/install\.mjs/);
   assert.match(runStep.run, /sysctl -w kernel\.apparmor_restrict_unprivileged_userns=0/);
-  assert.match(runStep.run, /test -s \.\/\.tmp\/impact-framework\/result\.yml/);
+  assert.match(runStep.run, /test -s \.\/\.tmp\/impact-framework\/result\.yaml/);
+  assert.doesNotMatch(workflowText, /result\.yml/, "if-run writes a .yaml output even when given .yml");
   assert.equal(runStep["continue-on-error"], true);
 });

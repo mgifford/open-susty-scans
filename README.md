@@ -128,8 +128,8 @@ Local helper commands:
 
 ```bash
 npm run if:cli -- write-manifest --url https://example.gov --output ./manifest.yml
-if-run --manifest ./manifest.yml --output ./result.yml
-npm run if:cli -- parse-result --result ./result.yml --feed ./reports/impact-framework/data.json --summary-out ./summary.json
+if-run --manifest ./manifest.yml --output ./result.yaml
+npm run if:cli -- parse-result --result ./result.yaml --feed ./reports/impact-framework/data.json --summary-out ./summary.json
 npm run impact:build -- --feed ./reports/impact-framework/data.json --output ./reports/impact-framework/index.html --repo mgifford/open-susty-scans
 ```
 

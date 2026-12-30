@@ -61,7 +61,7 @@ export function buildImpactFrameworkHtml(items, baseUrl, updatedAt) {
       : null;
     const summaryUrl = runPath ? `${runPath}summary.json` : null;
     const manifestUrl = runPath ? `${runPath}manifest.yml` : null;
-    const resultUrl = runPath ? `${runPath}result.yml` : null;
+    const resultUrl = runPath ? `${runPath}result.yaml` : null;
 
     return `
       <tr data-date="${htmlEscape(item.scannedAt)}" data-issue="${htmlEscape(String(item.issueNumber || 0))}" data-carbon="${htmlEscape(String(metrics.modeledEstimate.value ?? 0))}">
