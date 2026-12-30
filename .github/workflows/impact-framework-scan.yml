@@ -104,6 +104,9 @@ jobs:
         id: ifrun
         continue-on-error: true
         run: |
+          # Ubuntu 24.04 restricts the unprivileged user namespaces Chrome's
+          # sandbox needs. Re-enable them rather than launching without a sandbox.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
           if-run --manifest ./.tmp/impact-framework/manifest.yml --output ./.tmp/impact-framework/result.yml
           # if-run can log a plugin initialization error and still exit 0.
           test -s ./.tmp/impact-framework/result.yml

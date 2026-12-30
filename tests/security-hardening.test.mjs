@@ -228,6 +228,7 @@ test("scan workflows install Chrome and the IF workflow verifies its result file
   const runStep = steps.find((step) => step.name === "Run Impact Framework");
   assert.match(installStep.run, /npm install -g .*@tngtech\/if-webpage-plugins/);
   assert.match(browserStep.run, /@tngtech\/if-webpage-plugins\/node_modules\/puppeteer\/install\.mjs/);
+  assert.match(runStep.run, /sysctl -w kernel\.apparmor_restrict_unprivileged_userns=0/);
   assert.match(runStep.run, /test -s \.\/\.tmp\/impact-framework\/result\.yml/);
   assert.equal(runStep["continue-on-error"], true);
 });
