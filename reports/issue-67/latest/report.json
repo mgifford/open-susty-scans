@@ -1,0 +1,1548 @@
+{
+  "version": "0.1.0",
+  "scanTitle": "SCAN: https://civicactions.com",
+  "issueNumber": 67,
+  "generatedAt": "2026-12-30T09:43:42.541Z",
+  "requestedUrls": [
+    "https://civicactions.com"
+  ],
+  "summary": {
+    "okCount": 1,
+    "errorCount": 0,
+    "averagePerformanceScore": 0.76,
+    "averageBestPracticesScore": 0.96,
+    "totalTransferBytes": 2124598,
+    "totalCo2Grams": 0.8138939762772002,
+    "averageTransferBytes": 2124598,
+    "averageCo2GramsPerPage": 0.8138939762772002,
+    "averageRedundancyScore": 1,
+    "highUrgencyRedundancyCount": 0,
+    "averageModularizationScore": 45,
+    "highUrgencyModularizationCount": 1,
+    "averageDeadCodeScore": 1,
+    "highUrgencyDeadCodeCount": 0,
+    "averageNonCriticalResourcesScore": 1,
+    "highUrgencyNonCriticalResourcesCount": 0,
+    "averageFormValidationScore": 0,
+    "highUrgencyFormValidationCount": 0,
+    "averageMetadataScore": 45,
+    "highUrgencyMetadataCount": 0,
+    "averageLayoutAdaptationScore": 0,
+    "highUrgencyLayoutAdaptationCount": 0,
+    "averageSecurityLightScore": 4,
+    "highUrgencySecurityLightCount": 0,
+    "averageDependencyMaintenanceScore": 0,
+    "highUrgencyDependencyMaintenanceCount": 0,
+    "averageExpectedFilesScore": 30,
+    "highUrgencyExpectedFilesCount": 0,
+    "averageCompressionScore": 0,
+    "highUrgencyCompressionCount": 0,
+    "averageOptimizationScore": 100,
+    "highUrgencyOptimizationCount": 1,
+    "averageOfflineSupportScore": 100,
+    "highUrgencyOfflineSupportCount": 1,
+    "averageLanguageVersionScore": 0,
+    "highUrgencyLanguageVersionCount": 0,
+    "averageMediaHintsScore": 20,
+    "highUrgencyMediaHintsCount": 0,
+    "distinctSiteCount": 1,
+    "singleSiteScan": true,
+    "greenWeb": {
+      "pageHostsChecked": 1,
+      "pageHostsGreen": 1,
+      "pageHostsNotGreen": 0,
+      "pageHostsUnknown": 0,
+      "externalOriginsChecked": 1,
+      "externalOriginsGreen": 1,
+      "externalOriginsNotGreen": 0,
+      "externalOriginsUnknown": 0
+    }
+  },
+  "budgetGuidance": {
+    "wsgReference": {
+      "id": "3.1",
+      "title": "Set goals based on performance and energy impact",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#set-goals-based-on-performance-and-energy-impact"
+    },
+    "benchmarkReference": {
+      "name": "Sustainable Web Design Digital Carbon Ratings",
+      "url": "https://sustainablewebdesign.org/digital-carbon-ratings/"
+    },
+    "current": {
+      "averageTransferBytes": 2124598,
+      "averageCo2GramsPerPage": 0.8138939762772002,
+      "transferRating": "E",
+      "co2Rating": "F"
+    },
+    "recommendedBudget": {
+      "targetRating": "B",
+      "maxTransferBytesPerPage": 999270.4,
+      "maxCo2GramsPerPage": 0.145
+    },
+    "reductionsNeeded": {
+      "transferBytesPerPage": {
+        "absolute": 1125327.6,
+        "percent": 52.96661297807867,
+        "needsReduction": true
+      },
+      "co2GramsPerPage": {
+        "absolute": 0.6688939762772002,
+        "percent": 82.18441170148,
+        "needsReduction": true
+      }
+    },
+    "stretchBudget": {
+      "targetRating": "A",
+      "maxTransferBytesPerPage": 543897.6,
+      "maxCo2GramsPerPage": 0.079
+    }
+  },
+  "thirdPartyJsSummary": {
+    "wsgReference": {
+      "title": "Give third parties the same priority as first parties during assessment",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#give-third-parties-the-same-priority-as-first-parties-during-assessment"
+    },
+    "averageScore": 6,
+    "highUrgencyPages": 0,
+    "assessedPages": 1,
+    "providers": [
+      {
+        "hostname": "challenges.cloudflare.com",
+        "pageCount": 1,
+        "transferBytes": 29692,
+        "requestCount": 1,
+        "status": "green",
+        "hostedBy": "Cloudflare"
+      }
+    ]
+  },
+  "externalProviderRiskSummary": {
+    "recurringNonGreenProviders": [],
+    "nonGreenProviders": [],
+    "recurringUnknownProviders": []
+  },
+  "formValidationSummary": {
+    "wsgReference": {
+      "title": "Validate form errors and account for tooling requirements",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#validate-form-errors-and-account-for-tooling-requirements"
+    },
+    "uniqueElementSignaturesAssessed": 0,
+    "totalOccurrences": 0,
+    "reusedFromCacheCount": 0,
+    "recurringElements": [],
+    "recurringSearchElements": []
+  },
+  "metadataSummary": {
+    "wsgReference": {
+      "title": "Structure metadata for machine readability",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#structure-metadata-for-machine-readability"
+    },
+    "assessedPages": 1,
+    "averageScore": 45,
+    "highUrgencyPages": 0,
+    "missing": {
+      "missingLang": 0,
+      "missingDescription": 1,
+      "missingCanonical": 1,
+      "missingOpenGraphCore": 1,
+      "missingTwitterCard": 1,
+      "invalidStructuredData": 0
+    }
+  },
+  "layoutSupportSummary": {
+    "wsgReference": {
+      "title": "Ensure layouts work for different devices and requirements",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-layouts-work-for-different-devices-and-requirements"
+    },
+    "assessedPages": 1,
+    "averageScore": 0,
+    "highUrgencyPages": 0,
+    "mobileOverflowPages": 0,
+    "tabletOverflowPages": 0,
+    "totalMobileSmallTapTargets": 0,
+    "totalTabletSmallTapTargets": 0,
+    "totalFixedWidthOffenders": 0,
+    "pagesWithGridOverflow": 0,
+    "totalGridOverflowContainers": 0,
+    "totalGridContainersDetected": 0
+  },
+  "securityLightSummary": {
+    "wsgReference": {
+      "title": "Ensure that your code is secure",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-that-your-code-is-secure"
+    },
+    "assessedPages": 1,
+    "averageScore": 4,
+    "highUrgencyPages": 0,
+    "pagesWithoutCsp": 0,
+    "pagesWithoutHsts": 0,
+    "pagesWithVulnerableLibraries": 0,
+    "totalExternalScriptsWithoutIntegrity": 0
+  },
+  "dependencyMaintenanceSummary": {
+    "wsgReference": {
+      "title": "Use dependencies appropriately and ensure maintenance",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-dependencies-appropriately-and-ensure-maintenance"
+    },
+    "assessedPages": 1,
+    "averageScore": 0,
+    "highUrgencyPages": 0,
+    "pagesWithVulnerableDependencies": 0,
+    "totalVulnerableDependencies": 0,
+    "topRecurringLibraries": []
+  },
+  "expectedFilesSummary": {
+    "wsgReference": {
+      "title": "Include expected and beneficial files",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#include-expected-and-beneficial-files"
+    },
+    "assessedPages": 1,
+    "averageScore": 30,
+    "highUrgencyPages": 0,
+    "missing": {
+      "robotsTxt": 0,
+      "sitemapXml": 0,
+      "securityTxt": 1,
+      "webManifest": 1,
+      "favicon": 1
+    }
+  },
+  "compressionSummary": {
+    "wsgReference": {
+      "title": "Reduce data transfer with compression",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#reduce-data-transfer-with-compression"
+    },
+    "assessedPages": 1,
+    "averageScore": 0,
+    "highUrgencyPages": 0,
+    "pagesMissingTextCompression": 0,
+    "totalEstimatedSavingsBytes": 0,
+    "recurringOpportunities": []
+  },
+  "optimizationSummary": {
+    "wsgReference": {
+      "title": "Use the most efficient solution for your service",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-the-most-efficient-solution-for-your-service"
+    },
+    "assessedPages": 1,
+    "averageScore": 100,
+    "highUrgencyPages": 1,
+    "totalEstimatedSavingsBytes": 56530,
+    "totalEstimatedBlockingMs": 0,
+    "recurringOpportunities": []
+  },
+  "offlineSupportSummary": {
+    "wsgReference": {
+      "title": "Optimize caching and support offline access",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#optimize-caching-and-support-offline-access"
+    },
+    "assessedPages": 1,
+    "averageScore": 100,
+    "highUrgencyPages": 1,
+    "pagesWithoutServiceWorker": 1,
+    "pagesWithoutOfflineSupport": 1,
+    "pagesWithWeakCacheTtl": 1,
+    "recurringOpportunities": []
+  },
+  "languageVersionSummary": {
+    "wsgReference": {
+      "title": "Use the latest stable language version",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-the-latest-stable-language-version"
+    },
+    "assessedPages": 1,
+    "averageScore": 0,
+    "highUrgencyPages": 0,
+    "pagesWithOutdatedRuntimeSignals": 0,
+    "pagesWithVersionDisclosure": 0,
+    "topOutdatedSignals": []
+  },
+  "mediaHintsSummary": {
+    "wsgReference": {
+      "title": "Optimize media to reduce resource use",
+      "url": "https://www.w3.org/TR/web-sustainability-guidelines/#optimize-media-to-reduce-resource-use"
+    },
+    "assessedPages": 1,
+    "averageScore": 20,
+    "highUrgencyPages": 0,
+    "pagesWithAutoplay": 0,
+    "pagesWithUnmutedAutoplay": 0,
+    "pagesWithoutDarkMode": 1,
+    "pagesWithPartialDarkMode": 0,
+    "pagesWithLazyLoadingGap": 0
+  },
+  "gridAwareSummary": {
+    "assessedPages": 1,
+    "pagesWithDetection": 0,
+    "detectedUrls": []
+  },
+  "wsgHighlightsSummary": {
+    "assessedPages": 1,
+    "averageScore": 65,
+    "highlights": [
+      {
+        "guideline": "17.1",
+        "title": "Missing print style sheet",
+        "urgency": "low",
+        "detail": "Add a @media print stylesheet to ensure the page is optimized for paper-saving printing.",
+        "wsid": "17.printed documents",
+        "assessor": "script",
+        "example": "@media print {\n  /* Hide non-critical navigation and backgrounds */\n  nav, .ads, header, footer { display: none; }\n  body { font-size: 12pt; color: #000; background: #fff; }\n  a::after { content: \" (\" attr(href) \") \"; } /* Show URLs */\n}",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "11.3",
+        "title": "Incomplete media lazy loading",
+        "urgency": "medium",
+        "detail": "Only 0/1 images use loading=\"lazy\". Global lazy loading reduces initial data transfer and energy consumption.",
+        "wsid": "11.lazy loading",
+        "assessor": "script",
+        "example": "<img src=\"image.webp\" alt=\"Description\" loading=\"lazy\" width=\"800\" height=\"600\">\n<!-- Works for iframes too -->\n<iframe src=\"video.html\" loading=\"lazy\"></iframe>",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.5",
+        "title": "Missing explicit navigation structure",
+        "urgency": "medium",
+        "detail": "No <nav> or role=\"navigation\" tags found. Proper wayfinding helps users find content efficiently and reduces unnecessary page loads.",
+        "wsid": "2.navigation wayfinding",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-that-navigation-and-wayfinding-are-well-structured",
+        "assessor": "script",
+        "example": "<nav aria-label=\"Primary\">\n  <ul>\n    <li><a href=\"/\">Home</a></li>\n  </ul>\n</nav>",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.4",
+        "title": "Review User Journey Efficiency",
+        "urgency": "investigate",
+        "detail": "Have a human walk through the main user journeys and verify they require the fewest steps possible. Unnecessary steps waste user time and device energy. Look for redundant confirmations, forced account creation, and non-essential interstitials.",
+        "wsid": "2.minimize non-essential content",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#minimize-non-essential-content-interactivity-or-journeys",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.6",
+        "title": "Check for Engagement Traps",
+        "urgency": "investigate",
+        "detail": "Manually review the page for patterns that artificially prolong engagement: infinite scroll, autoplay carousels, sticky overlays, and notification permission prompts. These waste user attention and device energy.",
+        "wsid": "2.design to assist not distract",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#design-to-assist-and-not-to-distract",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.7",
+        "title": "Audit for Deceptive Design Patterns",
+        "urgency": "investigate",
+        "detail": "Have a human identify dark patterns: misleading consent dialogs, hidden unsubscribe links, forced continuity, and bait-and-switch flows. Deceptive patterns waste user time and undermine trust.",
+        "wsid": "2.avoid manipulative deceptive",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#avoid-being-manipulative-or-deceptive",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.14",
+        "title": "Verify Accessible Alternatives for All Media",
+        "urgency": "investigate",
+        "detail": "Manually check that every video has captions, every audio file has a transcript, every image has meaningful alt text, and every PDF has an accessible HTML alternative. Alternatives let assistive technology users avoid re-downloading heavy formats.",
+        "wsid": "2.offer suitable alternatives",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#offer-suitable-alternatives-for-every-format-used",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.18",
+        "title": "Confirm User Research Was Conducted",
+        "urgency": "investigate",
+        "detail": "Verify that genuine user research or usability testing has informed the design. Research-driven design reduces wasted iterations, removes unnecessary features, and ensures the product meets real needs efficiently.",
+        "wsid": "2.involve users early",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#involve-users-early-in-the-project",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "2.10",
+        "title": "Review Content Conciseness",
+        "urgency": "investigate",
+        "detail": "Use a Large Language Model (e.g. locally or via API) to evaluate page text for conciseness and clarity. Removing superfluous text reduces payload, reading time, and inference energy for search engines indexing this content.",
+        "wsid": "2.provide clear inclusive content",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#provide-clear-inclusive-content-with-purpose",
+        "assessor": "ai",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "4.4",
+        "title": "Verify Error Pages and Redirects Are Configured",
+        "urgency": "investigate",
+        "detail": "Have a human check that custom 404 and 500 error pages exist and that there are no redirect chains longer than one hop. Broken links force wasted round-trips. Redirect chains multiply transfer costs.",
+        "wsid": "4.error pages redirection",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#setup-necessary-error-pages-and-redirection-links",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "4.10",
+        "title": "Review CDN Usage and Geographic Distribution",
+        "urgency": "investigate",
+        "detail": "Confirm that static assets are served from a CDN and that the CDN edge nodes are geographically close to the primary audience. CDN misuse—or absence—increases last-mile transfer distance and the associated energy cost of data delivery.",
+        "wsid": "4.content delivery networks",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#use-content-delivery-networks-cdns-appropriately",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "5.2",
+        "title": "Confirm a Sustainability Advocate Is Assigned",
+        "urgency": "investigate",
+        "detail": "Verify that someone on the team has explicit responsibility for web sustainability. Without a designated advocate, sustainability improvements tend to be deprioritized and never reach the backlog.",
+        "wsid": "5.assign sustainability advocate",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#assign-a-sustainability-advocate",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      },
+      {
+        "guideline": "5.8",
+        "title": "Check for a Public Sustainability Statement",
+        "urgency": "investigate",
+        "detail": "Look for a publicly accessible sustainability statement, disclosure page, or environmental policy. Mandatory disclosure requirements are growing globally and transparency builds user trust. The statement should include measurable targets and dates.",
+        "wsid": "5.support mandatory disclosures",
+        "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting",
+        "assessor": "human",
+        "pageCount": 1,
+        "pages": {},
+        "criteria": null
+      }
+    ]
+  },
+  "siteGuidance": {
+    "siteCount": 1,
+    "singleSiteScan": true,
+    "sites": [
+      {
+        "origin": "https://civicactions.com",
+        "pageCount": 1,
+        "sharedRecommendations": [
+          {
+            "area": "expected-files",
+            "urgency": "low",
+            "title": "Publish .well-known/security.txt",
+            "detail": ".well-known/security.txt is missing for all sampled pages on https://civicactions.com."
+          },
+          {
+            "area": "offline-support",
+            "urgency": "high",
+            "title": "Introduce service worker support",
+            "detail": "No sampled pages on https://civicactions.com indicate service worker support for offline resilience."
+          },
+          {
+            "area": "offline-support",
+            "urgency": "high",
+            "title": "Support offline fallback behavior",
+            "detail": "Offline page behavior was not detected across sampled pages on https://civicactions.com."
+          }
+        ],
+        "recurringCompression": [],
+        "recurringOptimization": [],
+        "recurringOfflineOpportunities": [],
+        "recurringDependencies": [],
+        "recurringRuntimeSignals": [],
+        "pageSpecific": [
+          {
+            "url": "https://civicactions.com",
+            "securityScore": 4,
+            "dependencyScore": 0,
+            "expectedFilesScore": 30,
+            "compressionScore": 0,
+            "optimizationScore": 100,
+            "offlineScore": 100,
+            "languageScore": 0,
+            "mediaHintsScore": 20,
+            "urgency": "high",
+            "topRecommendations": [
+              {
+                "title": "No major compression opportunity detected",
+                "urgency": "low",
+                "detail": "Compression signals look healthy in current Lighthouse audits; continue enforcing compression and asset encoding in CI/CD."
+              },
+              {
+                "title": "Remove unused JavaScript",
+                "urgency": "medium",
+                "detail": "Reduce dead JS and split bundles to avoid shipping non-critical code. Estimated byte savings: 55.21 KB."
+              },
+              {
+                "title": "Add service worker support",
+                "urgency": "high",
+                "detail": "Register a service worker to support resilient caching and offline behavior for key routes."
+              },
+              {
+                "title": "Ensure critical routes work offline",
+                "urgency": "high",
+                "detail": "Provide an offline fallback strategy for key pages and shell assets."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "crossPagePatterns": {
+    "heavyAssetPatterns": [],
+    "recurringTargets": [],
+    "recurringOrigins": [],
+    "designSystemGuidance": [
+      "No strong cross-page modularization patterns were detected in this scan. Focus on page-level opportunities first."
+    ]
+  },
+  "results": [
+    {
+      "url": "https://civicactions.com",
+      "status": "ok",
+      "finalUrl": "https://civicactions.com/",
+      "performanceScore": 0.76,
+      "bestPracticesScore": 0.96,
+      "transferBytes": 2124598,
+      "co2Grams": 0.8138939762772002,
+      "greenWeb": {
+        "page": {
+          "hostname": "civicactions.com",
+          "checked": true,
+          "status": "green",
+          "green": true,
+          "hostedBy": "Cloudflare",
+          "hostedByWebsite": "https://www.cloudflare.com",
+          "listedProvider": true,
+          "partner": null,
+          "modified": "2026-11-04T18:39:38",
+          "supportingDocuments": [
+            {
+              "id": 18,
+              "title": "Blog post - The Climate and Cloudflare",
+              "link": "https://blog.cloudflare.com/the-climate-and-cloudflare/"
+            },
+            {
+              "id": 1264,
+              "title": "Cloudflare 2023 Emissions Inventory",
+              "link": "https://media.greenweb.org/uploads/Cloudflare_2023_Emissions_Inventory.pdf"
+            },
+            {
+              "id": 2532,
+              "title": "2025 Impact Report",
+              "link": "https://media.greenweb.org/uploads/Impact-Report-2025_01282026.pdf"
+            }
+          ],
+          "source": "https://api.thegreenwebfoundation.org/api/v3/greencheck/civicactions.com",
+          "error": null
+        },
+        "externalAssets": [
+          {
+            "hostname": "challenges.cloudflare.com",
+            "resourceType": "script",
+            "requestCount": 1,
+            "transferBytes": 29692,
+            "sampleUrl": "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js?onload=_5954ab05e49c7b5084e7493d&render=explicit",
+            "greenCheck": {
+              "hostname": "challenges.cloudflare.com",
+              "checked": true,
+              "status": "green",
+              "green": true,
+              "hostedBy": "Cloudflare",
+              "hostedByWebsite": "https://www.cloudflare.com",
+              "listedProvider": true,
+              "partner": null,
+              "modified": "2026-06-19T23:10:21",
+              "supportingDocuments": [
+                {
+                  "id": 18,
+                  "title": "Blog post - The Climate and Cloudflare",
+                  "link": "https://blog.cloudflare.com/the-climate-and-cloudflare/"
+                },
+                {
+                  "id": 1264,
+                  "title": "Cloudflare 2023 Emissions Inventory",
+                  "link": "https://media.greenweb.org/uploads/Cloudflare_2023_Emissions_Inventory.pdf"
+                },
+                {
+                  "id": 2532,
+                  "title": "2025 Impact Report",
+                  "link": "https://media.greenweb.org/uploads/Impact-Report-2025_01282026.pdf"
+                }
+              ],
+              "source": "https://api.thegreenwebfoundation.org/api/v3/greencheck/challenges.cloudflare.com",
+              "error": null
+            }
+          }
+        ],
+        "summary": {
+          "pageStatus": "green",
+          "externalOriginCount": 1,
+          "greenCount": 2,
+          "notGreenCount": 0,
+          "unknownCount": 0
+        }
+      },
+      "formValidation": {
+        "score": 0,
+        "urgency": "low",
+        "pageElementOccurrences": 0,
+        "uniqueElementsAssessed": 0,
+        "reusedFromCacheCount": 0,
+        "components": [],
+        "recommendations": [
+          {
+            "title": "No major form validation risks detected",
+            "urgency": "low",
+            "detail": "Continue testing form flows to ensure error handling remains clear across templates."
+          }
+        ]
+      },
+      "metadata": {
+        "score": 45,
+        "urgency": "medium",
+        "checks": {
+          "hasTitle": true,
+          "hasLang": true,
+          "hasDescription": false,
+          "hasCanonical": false,
+          "hasOpenGraphCore": false,
+          "hasTwitterCard": false,
+          "hasViewport": true,
+          "hasCharset": false,
+          "hasValidStructuredData": true,
+          "hasInvalidStructuredData": false
+        },
+        "observed": {
+          "title": "Just a moment...",
+          "lang": "en-US",
+          "charset": "",
+          "viewport": "width=device-width,initial-scale=1",
+          "description": "",
+          "robots": "noindex,nofollow",
+          "canonical": "",
+          "ogTitle": "",
+          "ogDescription": "",
+          "ogType": "",
+          "ogUrl": "",
+          "twitterCard": "",
+          "ldJsonCount": 0,
+          "validLdJsonCount": 0,
+          "invalidLdJsonCount": 0
+        },
+        "recommendations": [
+          {
+            "title": "Add canonical URL metadata",
+            "urgency": "medium",
+            "detail": "Use rel=canonical to reduce duplicate URL ambiguity for crawlers and tooling."
+          },
+          {
+            "title": "Add meta description",
+            "urgency": "medium",
+            "detail": "Provide a concise description to improve machine interpretation and preview quality."
+          },
+          {
+            "title": "Complete Open Graph metadata",
+            "urgency": "medium",
+            "detail": "Include og:title, og:description, og:type, and og:url for robust machine-readable sharing metadata."
+          },
+          {
+            "title": "Add twitter:card metadata",
+            "urgency": "low",
+            "detail": "Include twitter card metadata to improve cross-platform machine-readable previews."
+          }
+        ]
+      },
+      "layoutAdaptation": {
+        "score": 0,
+        "urgency": "low",
+        "checks": {
+          "testedMobile": true,
+          "testedTablet": true,
+          "horizontalOverflowOnMobile": false,
+          "horizontalOverflowOnTablet": false,
+          "mobileSmallTapTargets": 0,
+          "tabletSmallTapTargets": 0,
+          "fixedWidthOffenders": 0,
+          "oversizedMedia": 0,
+          "gridContainersDetected": 0,
+          "mobileGridOverflowContainers": 0,
+          "tabletGridOverflowContainers": 0,
+          "gridOverflowContainers": 0,
+          "scanErrors": 0
+        },
+        "perDevice": [
+          {
+            "device": "mobile",
+            "viewportWidth": 390,
+            "viewportHeight": 844,
+            "contentWidth": 390,
+            "horizontalOverflowPx": 0,
+            "hasHorizontalOverflow": false,
+            "fixedWidthOffenders": 0,
+            "smallTapTargets": 0,
+            "oversizedMedia": 0,
+            "gridContainersDetected": 0,
+            "gridOverflowContainers": 0
+          },
+          {
+            "device": "tablet",
+            "viewportWidth": 820,
+            "viewportHeight": 1180,
+            "contentWidth": 820,
+            "horizontalOverflowPx": 0,
+            "hasHorizontalOverflow": false,
+            "fixedWidthOffenders": 0,
+            "smallTapTargets": 0,
+            "oversizedMedia": 0,
+            "gridContainersDetected": 0,
+            "gridOverflowContainers": 0
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Layout adaptation looks healthy",
+            "urgency": "low",
+            "detail": "No major mobile or tablet layout issues were detected in this sample."
+          }
+        ]
+      },
+      "securityLight": {
+        "score": 4,
+        "urgency": "low",
+        "checks": {
+          "isHttps": true,
+          "hasHsts": true,
+          "hasCsp": true,
+          "hasXContentTypeOptions": true,
+          "hasReferrerPolicy": true,
+          "hasPermissionsPolicy": true,
+          "exposesServerFingerprint": true,
+          "externalScriptCount": 0,
+          "externalScriptsWithoutIntegrity": 0,
+          "vulnerableLibraryCount": 0
+        },
+        "observed": {
+          "headers": {
+            "accept-ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+            "cf-mitigated": "challenge",
+            "cf-ray": "a72019f3eefd9d4f-IAD",
+            "content-encoding": "gzip",
+            "content-security-policy": "default-src 'none'; script-src 'nonce-0fDuug5Fg2RdoMlppQS7Mn' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
+            "content-type": "text/html; charset=UTF-8",
+            "critical-ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
+            "cross-origin-embedder-policy": "require-corp",
+            "cross-origin-opener-policy": "same-origin",
+            "cross-origin-resource-policy": "same-origin",
+            "date": "Wed, 30 Dec 2026 09:43:38 GMT",
+            "origin-agent-cluster": "?1",
+            "permissions-policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
+            "referrer-policy": "same-origin",
+            "server": "cloudflare",
+            "server-timing": "chlray;desc=\"a72019f3eefd9d4f\"",
+            "strict-transport-security": "max-age=300",
+            "x-content-type-options": "nosniff",
+            "x-frame-options": "SAMEORIGIN"
+          },
+          "vulnerableLibrariesAuditScore": null,
+          "vulnerableLibraries": []
+        },
+        "recommendations": [
+          {
+            "title": "No major lightweight security flags detected",
+            "urgency": "low",
+            "detail": "Keep dependencies and response headers reviewed regularly as part of release checks."
+          }
+        ]
+      },
+      "expectedFiles": {
+        "score": 30,
+        "urgency": "medium",
+        "origin": "https://civicactions.com",
+        "checks": [
+          {
+            "path": "/robots.txt",
+            "kind": "expected",
+            "url": "https://civicactions.com/robots.txt",
+            "found": true,
+            "status": 200,
+            "contentType": "text/plain"
+          },
+          {
+            "path": "/sitemap.xml",
+            "kind": "beneficial",
+            "url": "https://civicactions.com/sitemap.xml",
+            "found": true,
+            "status": 200,
+            "contentType": "application/xml; charset=utf-8"
+          },
+          {
+            "path": "/.well-known/security.txt",
+            "kind": "beneficial",
+            "url": "https://civicactions.com/.well-known/security.txt",
+            "found": false,
+            "status": 404,
+            "contentType": "text/html; charset=utf-8"
+          },
+          {
+            "path": "/manifest.webmanifest",
+            "kind": "beneficial",
+            "url": "https://civicactions.com/manifest.webmanifest",
+            "found": false,
+            "status": 404,
+            "contentType": "text/html; charset=utf-8"
+          },
+          {
+            "path": "/favicon.ico",
+            "kind": "beneficial",
+            "url": "https://civicactions.com/favicon.ico",
+            "found": false,
+            "status": 404,
+            "contentType": "text/html; charset=utf-8"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Add beneficial discoverability and maintenance files",
+            "urgency": "medium",
+            "detail": "Missing beneficial file(s): /.well-known/security.txt, /manifest.webmanifest, /favicon.ico."
+          }
+        ]
+      },
+      "mediaHints": {
+        "score": 20,
+        "urgency": "low",
+        "checks": {
+          "hasDarkMode": false,
+          "hasMetaColorScheme": false,
+          "hasDarkModeQuery": false,
+          "hasColorSchemePropertyWithDark": false,
+          "darkModeMediaRuleCount": 0,
+          "darkModeStyleRuleCount": 0,
+          "darkModeDeclarationCount": 0,
+          "darkModeLikelyPartial": false,
+          "autoplayingMedia": [],
+          "autoplayCount": 0,
+          "unmutedAutoplayCount": 0,
+          "totalImages": 0,
+          "imagesWithLazy": 0,
+          "imagesWithoutLazy": 0
+        },
+        "recommendations": [
+          {
+            "title": "Add dark mode support",
+            "urgency": "medium",
+            "detail": "No prefers-color-scheme: dark media query or color-scheme meta tag was found. Dark mode reduces energy use on OLED screens and improves user choice."
+          }
+        ]
+      },
+      "wsgCustom": {
+        "score": 65,
+        "urgency": "medium",
+        "data": {
+          "hasPrintStyles": false,
+          "hasPartialPrintStyles": false,
+          "hasPrintStylesheetLinkOnly": false,
+          "printMediaRuleCount": 0,
+          "printStyleRuleCount": 0,
+          "printDeclarationCount": 0,
+          "hasPrintOptimizationRule": false,
+          "hasPrintColorAdjustRule": false,
+          "hasReducedMotion": true,
+          "media": {
+            "totalImages": 1,
+            "lazyImages": 0,
+            "totalIframes": 0,
+            "lazyIframes": 0
+          },
+          "typography": {
+            "primaryFont": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+            "usesSystemFont": true
+          },
+          "tracking": {
+            "count": 0,
+            "scripts": []
+          },
+          "semantics": {
+            "hasNavigation": false,
+            "hasMainContent": true
+          }
+        },
+        "recommendations": [
+          {
+            "guideline": "17.1",
+            "title": "Missing print style sheet",
+            "urgency": "low",
+            "detail": "Add a @media print stylesheet to ensure the page is optimized for paper-saving printing.",
+            "wsid": "17.printed documents",
+            "assessor": "script",
+            "example": "@media print {\n  /* Hide non-critical navigation and backgrounds */\n  nav, .ads, header, footer { display: none; }\n  body { font-size: 12pt; color: #000; background: #fff; }\n  a::after { content: \" (\" attr(href) \") \"; } /* Show URLs */\n}"
+          },
+          {
+            "guideline": "11.3",
+            "title": "Incomplete media lazy loading",
+            "urgency": "medium",
+            "detail": "Only 0/1 images use loading=\"lazy\". Global lazy loading reduces initial data transfer and energy consumption.",
+            "wsid": "11.lazy loading",
+            "assessor": "script",
+            "example": "<img src=\"image.webp\" alt=\"Description\" loading=\"lazy\" width=\"800\" height=\"600\">\n<!-- Works for iframes too -->\n<iframe src=\"video.html\" loading=\"lazy\"></iframe>"
+          },
+          {
+            "guideline": "2.5",
+            "title": "Missing explicit navigation structure",
+            "urgency": "medium",
+            "detail": "No <nav> or role=\"navigation\" tags found. Proper wayfinding helps users find content efficiently and reduces unnecessary page loads.",
+            "wsid": "2.navigation wayfinding",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#ensure-that-navigation-and-wayfinding-are-well-structured",
+            "assessor": "script",
+            "example": "<nav aria-label=\"Primary\">\n  <ul>\n    <li><a href=\"/\">Home</a></li>\n  </ul>\n</nav>"
+          },
+          {
+            "guideline": "2.4",
+            "title": "Review User Journey Efficiency",
+            "urgency": "investigate",
+            "detail": "Have a human walk through the main user journeys and verify they require the fewest steps possible. Unnecessary steps waste user time and device energy. Look for redundant confirmations, forced account creation, and non-essential interstitials.",
+            "wsid": "2.minimize non-essential content",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#minimize-non-essential-content-interactivity-or-journeys",
+            "assessor": "human"
+          },
+          {
+            "guideline": "2.6",
+            "title": "Check for Engagement Traps",
+            "urgency": "investigate",
+            "detail": "Manually review the page for patterns that artificially prolong engagement: infinite scroll, autoplay carousels, sticky overlays, and notification permission prompts. These waste user attention and device energy.",
+            "wsid": "2.design to assist not distract",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#design-to-assist-and-not-to-distract",
+            "assessor": "human"
+          },
+          {
+            "guideline": "2.7",
+            "title": "Audit for Deceptive Design Patterns",
+            "urgency": "investigate",
+            "detail": "Have a human identify dark patterns: misleading consent dialogs, hidden unsubscribe links, forced continuity, and bait-and-switch flows. Deceptive patterns waste user time and undermine trust.",
+            "wsid": "2.avoid manipulative deceptive",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#avoid-being-manipulative-or-deceptive",
+            "assessor": "human"
+          },
+          {
+            "guideline": "2.14",
+            "title": "Verify Accessible Alternatives for All Media",
+            "urgency": "investigate",
+            "detail": "Manually check that every video has captions, every audio file has a transcript, every image has meaningful alt text, and every PDF has an accessible HTML alternative. Alternatives let assistive technology users avoid re-downloading heavy formats.",
+            "wsid": "2.offer suitable alternatives",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#offer-suitable-alternatives-for-every-format-used",
+            "assessor": "human"
+          },
+          {
+            "guideline": "2.18",
+            "title": "Confirm User Research Was Conducted",
+            "urgency": "investigate",
+            "detail": "Verify that genuine user research or usability testing has informed the design. Research-driven design reduces wasted iterations, removes unnecessary features, and ensures the product meets real needs efficiently.",
+            "wsid": "2.involve users early",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#involve-users-early-in-the-project",
+            "assessor": "human"
+          },
+          {
+            "guideline": "2.10",
+            "title": "Review Content Conciseness",
+            "urgency": "investigate",
+            "detail": "Use a Large Language Model (e.g. locally or via API) to evaluate page text for conciseness and clarity. Removing superfluous text reduces payload, reading time, and inference energy for search engines indexing this content.",
+            "wsid": "2.provide clear inclusive content",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#provide-clear-inclusive-content-with-purpose",
+            "assessor": "ai"
+          },
+          {
+            "guideline": "4.4",
+            "title": "Verify Error Pages and Redirects Are Configured",
+            "urgency": "investigate",
+            "detail": "Have a human check that custom 404 and 500 error pages exist and that there are no redirect chains longer than one hop. Broken links force wasted round-trips. Redirect chains multiply transfer costs.",
+            "wsid": "4.error pages redirection",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#setup-necessary-error-pages-and-redirection-links",
+            "assessor": "human"
+          },
+          {
+            "guideline": "4.10",
+            "title": "Review CDN Usage and Geographic Distribution",
+            "urgency": "investigate",
+            "detail": "Confirm that static assets are served from a CDN and that the CDN edge nodes are geographically close to the primary audience. CDN misuse—or absence—increases last-mile transfer distance and the associated energy cost of data delivery.",
+            "wsid": "4.content delivery networks",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#use-content-delivery-networks-cdns-appropriately",
+            "assessor": "human"
+          },
+          {
+            "guideline": "5.2",
+            "title": "Confirm a Sustainability Advocate Is Assigned",
+            "urgency": "investigate",
+            "detail": "Verify that someone on the team has explicit responsibility for web sustainability. Without a designated advocate, sustainability improvements tend to be deprioritized and never reach the backlog.",
+            "wsid": "5.assign sustainability advocate",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#assign-a-sustainability-advocate",
+            "assessor": "human"
+          },
+          {
+            "guideline": "5.8",
+            "title": "Check for a Public Sustainability Statement",
+            "urgency": "investigate",
+            "detail": "Look for a publicly accessible sustainability statement, disclosure page, or environmental policy. Mandatory disclosure requirements are growing globally and transparency builds user trust. The statement should include measurable targets and dates.",
+            "wsid": "5.support mandatory disclosures",
+            "wsgUrl": "https://www.w3.org/TR/web-sustainability-guidelines/#support-mandatory-disclosures-and-reporting",
+            "assessor": "human"
+          }
+        ]
+      },
+      "gridAware": {
+        "detected": false,
+        "signals": {
+          "hasGridAwareAttr": false,
+          "gridAwareValue": null,
+          "hasInfoBar": false,
+          "scriptSignals": [],
+          "headerSignals": [],
+          "electricityMapsRequests": 0
+        },
+        "recommendations": [
+          {
+            "title": "Consider implementing grid-aware website adaptation",
+            "urgency": "investigate",
+            "detail": "Grid-aware websites serve lighter experiences when the local grid runs on carbon-intensive energy. The Green Web Foundation provides a JS library and edge-function plugins (Cloudflare Workers, Netlify Edge) to implement this with minimal code.",
+            "wsgUrl": "https://www.thegreenwebfoundation.org/tools/grid-aware-websites/",
+            "assessor": "human"
+          }
+        ]
+      },
+      "compressionOpportunities": {
+        "wsgReference": {
+          "title": "Reduce data transfer with compression",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#reduce-data-transfer-with-compression"
+        },
+        "score": 0,
+        "urgency": "low",
+        "totalEstimatedSavingsBytes": 0,
+        "checks": {
+          "hasEffectiveTextCompression": true
+        },
+        "opportunities": [],
+        "recommendations": [
+          {
+            "title": "No major compression opportunity detected",
+            "urgency": "low",
+            "detail": "Compression signals look healthy in current Lighthouse audits; continue enforcing compression and asset encoding in CI/CD."
+          }
+        ]
+      },
+      "optimizationOpportunities": {
+        "wsgReference": {
+          "title": "Use the most efficient solution for your service",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-the-most-efficient-solution-for-your-service"
+        },
+        "score": 100,
+        "urgency": "high",
+        "totalEstimatedSavingsBytes": 56530,
+        "totalEstimatedBlockingMs": 0,
+        "opportunities": [
+          {
+            "id": "unused-javascript",
+            "title": "Remove unused JavaScript",
+            "detail": "Reduce dead JS and split bundles to avoid shipping non-critical code.",
+            "estimatedSavingsBytes": 56530,
+            "estimatedBlockingMs": 0,
+            "displayValue": "Est savings of 55 KiB",
+            "urgency": "medium",
+            "sourceAuditId": "unused-javascript"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Remove unused JavaScript",
+            "urgency": "medium",
+            "detail": "Reduce dead JS and split bundles to avoid shipping non-critical code. Estimated byte savings: 55.21 KB."
+          }
+        ]
+      },
+      "dependencyMaintenance": {
+        "wsgReference": {
+          "title": "Use dependencies appropriately and ensure maintenance",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-dependencies-appropriately-and-ensure-maintenance"
+        },
+        "score": 0,
+        "urgency": "low",
+        "vulnerableLibraryCount": 0,
+        "vulnerableLibraries": [],
+        "externalScriptsWithoutIntegrity": 0,
+        "recommendations": [
+          {
+            "title": "No dependency maintenance warnings detected",
+            "urgency": "low",
+            "detail": "No vulnerable dependency flags were found for this page in the current lightweight checks."
+          }
+        ]
+      },
+      "offlineSupport": {
+        "wsgReference": {
+          "title": "Optimize caching and support offline access",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#optimize-caching-and-support-offline-access"
+        },
+        "score": 100,
+        "urgency": "high",
+        "checks": {
+          "hasServiceWorker": false,
+          "worksOffline": false,
+          "hasInstallableManifest": false,
+          "hasOfflineStartUrl": false,
+          "longCacheTtlScore": 0,
+          "cacheSavingsBytes": 0
+        },
+        "opportunities": [
+          {
+            "id": "service-worker",
+            "title": "Add service worker support",
+            "urgency": "high",
+            "detail": "Register a service worker to support resilient caching and offline behavior for key routes."
+          },
+          {
+            "id": "works-offline",
+            "title": "Ensure critical routes work offline",
+            "urgency": "high",
+            "detail": "Provide an offline fallback strategy for key pages and shell assets."
+          },
+          {
+            "id": "installable-manifest",
+            "title": "Improve web app manifest support",
+            "urgency": "medium",
+            "detail": "Complete manifest fields so clients can install and run an app-like experience."
+          },
+          {
+            "id": "offline-start-url",
+            "title": "Support offline start URL behavior",
+            "urgency": "medium",
+            "detail": "Ensure start URL and shell routing can load in disconnected conditions."
+          },
+          {
+            "id": "uses-long-cache-ttl",
+            "title": "Strengthen static asset cache TTL",
+            "urgency": "high",
+            "detail": "Improve long-lived cache headers for immutable static assets."
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Add service worker support",
+            "urgency": "high",
+            "detail": "Register a service worker to support resilient caching and offline behavior for key routes."
+          },
+          {
+            "title": "Ensure critical routes work offline",
+            "urgency": "high",
+            "detail": "Provide an offline fallback strategy for key pages and shell assets."
+          },
+          {
+            "title": "Improve web app manifest support",
+            "urgency": "medium",
+            "detail": "Complete manifest fields so clients can install and run an app-like experience."
+          },
+          {
+            "title": "Support offline start URL behavior",
+            "urgency": "medium",
+            "detail": "Ensure start URL and shell routing can load in disconnected conditions."
+          },
+          {
+            "title": "Strengthen static asset cache TTL",
+            "urgency": "high",
+            "detail": "Improve long-lived cache headers for immutable static assets."
+          }
+        ]
+      },
+      "languageVersionGuidance": {
+        "wsgReference": {
+          "title": "Use the latest stable language version",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#use-the-latest-stable-language-version"
+        },
+        "score": 0,
+        "urgency": "low",
+        "observedTechnologies": [],
+        "outdatedTechnologies": [],
+        "vulnerableLibraryCount": 0,
+        "recommendations": [
+          {
+            "title": "No obvious outdated runtime version disclosed",
+            "urgency": "low",
+            "detail": "No clearly outdated runtime version signals were exposed in sampled HTTP headers. Verify language/runtime versions in source and CI since backend versions are not always externally visible."
+          }
+        ]
+      },
+      "deadCode": {
+        "score": 1,
+        "urgency": "low",
+        "transferBytes": 2124598,
+        "css": {
+          "unusedBytes": 0,
+          "ratio": 0,
+          "auditId": "unused-css-rules"
+        },
+        "javascript": {
+          "unusedBytes": 56530,
+          "duplicatedBytes": 0,
+          "ratio": 0.026607386432633374,
+          "auditIds": [
+            "unused-javascript",
+            "duplicated-javascript"
+          ]
+        },
+        "html": {
+          "estimatedPenalty": 0,
+          "totalBodyElements": 0,
+          "maxDepth": 0,
+          "maxChildElements": 0,
+          "note": "HTML dead code cannot be measured directly from Lighthouse. This score estimates unnecessary markup from DOM size and complexity signals."
+        },
+        "recommendations": [
+          {
+            "area": "javascript",
+            "title": "Remove unused JavaScript and feature bundles",
+            "urgency": "medium",
+            "estimatedSavingsBytes": 56530,
+            "strategy": "Drop unused packages and feature code, or move them behind route-level or interaction-triggered imports.",
+            "wsg": null
+          }
+        ],
+        "wsg": null
+      },
+      "nonCriticalResources": {
+        "score": 1,
+        "urgency": "low",
+        "transferBytes": 2124598,
+        "estimatedDeferrableBytes": 56530,
+        "renderBlockingMs": 0,
+        "breakdown": {
+          "offscreenImageSavings": 0,
+          "unusedJavascriptSavings": 56530,
+          "unusedCssSavings": 0
+        },
+        "candidates": [
+          {
+            "title": "Defer non-critical JavaScript",
+            "area": "javascript",
+            "urgency": "medium",
+            "estimatedSavingsBytes": 56530,
+            "strategy": "Split bundles and load feature code on interaction or route transition.",
+            "wsg": {
+              "categoryId": "3",
+              "categoryName": "Web Development",
+              "id": "defer-the-loading-of-non-critical-resources",
+              "title": "Defer the loading of non-critical resources",
+              "url": "https://www.w3.org/TR/web-sustainability-guidelines/#defer-the-loading-of-non-critical-resources",
+              "subheading": "Load non-essential assets asynchronously or with prioritization to improve rendering performance and avoid visual issues."
+            }
+          },
+          {
+            "title": "Evaluate deferred loading for heavy script from civicactions.com",
+            "area": "script",
+            "urgency": "high",
+            "estimatedSavingsBytes": 286803,
+            "url": "https://civicactions.com/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a72019ca29349d4f",
+            "strategy": "Confirm this asset is required for first paint; defer or lazy-load if not critical.",
+            "wsg": {
+              "categoryId": "3",
+              "categoryName": "Web Development",
+              "id": "defer-the-loading-of-non-critical-resources",
+              "title": "Defer the loading of non-critical resources",
+              "url": "https://www.w3.org/TR/web-sustainability-guidelines/#defer-the-loading-of-non-critical-resources",
+              "subheading": "Load non-essential assets asynchronously or with prioritization to improve rendering performance and avoid visual issues."
+            }
+          }
+        ],
+        "wsg": {
+          "categoryId": "3",
+          "categoryName": "Web Development",
+          "id": "defer-the-loading-of-non-critical-resources",
+          "title": "Defer the loading of non-critical resources",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#defer-the-loading-of-non-critical-resources",
+          "subheading": "Load non-essential assets asynchronously or with prioritization to improve rendering performance and avoid visual issues."
+        }
+      },
+      "thirdPartyJs": {
+        "wsgReference": {
+          "title": "Give third parties the same priority as first parties during assessment",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#give-third-parties-the-same-priority-as-first-parties-during-assessment"
+        },
+        "score": 6,
+        "urgency": "low",
+        "providerCount": 1,
+        "requestCount": 1,
+        "transferBytes": 29692,
+        "notGreenCount": 0,
+        "unknownCount": 0,
+        "scripts": [
+          {
+            "hostname": "challenges.cloudflare.com",
+            "resourceType": "script",
+            "requestCount": 1,
+            "transferBytes": 29692,
+            "sampleUrl": "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js?onload=_5954ab05e49c7b5084e7493d&render=explicit",
+            "greenCheck": {
+              "hostname": "challenges.cloudflare.com",
+              "checked": true,
+              "status": "green",
+              "green": true,
+              "hostedBy": "Cloudflare",
+              "hostedByWebsite": "https://www.cloudflare.com",
+              "listedProvider": true,
+              "partner": null,
+              "modified": "2026-06-19T23:10:21",
+              "supportingDocuments": [
+                {
+                  "id": 18,
+                  "title": "Blog post - The Climate and Cloudflare",
+                  "link": "https://blog.cloudflare.com/the-climate-and-cloudflare/"
+                },
+                {
+                  "id": 1264,
+                  "title": "Cloudflare 2023 Emissions Inventory",
+                  "link": "https://media.greenweb.org/uploads/Cloudflare_2023_Emissions_Inventory.pdf"
+                },
+                {
+                  "id": 2532,
+                  "title": "2025 Impact Report",
+                  "link": "https://media.greenweb.org/uploads/Impact-Report-2025_01282026.pdf"
+                }
+              ],
+              "source": "https://api.thegreenwebfoundation.org/api/v3/greencheck/challenges.cloudflare.com",
+              "error": null
+            }
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Maintain a third-party JavaScript inventory",
+            "urgency": "low",
+            "detail": "Track 1 third-party script origin(s) and assign an owner plus business justification for each."
+          }
+        ]
+      },
+      "redundancy": {
+        "score": 1,
+        "urgency": "low",
+        "transferBytes": 2124598,
+        "estimatedRedundantBytes": 56530,
+        "redundancyRatio": 0.026607386432633374,
+        "relatedAuditIds": [
+          "unused-css-rules",
+          "unused-javascript",
+          "unminified-css",
+          "unminified-javascript"
+        ],
+        "wasteByAudit": [
+          {
+            "auditId": "unused-javascript",
+            "title": "Reduce unused JavaScript",
+            "savingsBytes": 56530,
+            "displayValue": "Est savings of 55 KiB"
+          }
+        ],
+        "recommendations": [
+          {
+            "title": "Reduce unused javascript",
+            "urgency": "medium",
+            "estimatedSavingsBytes": 56530,
+            "auditId": "unused-javascript",
+            "wsg": null
+          }
+        ],
+        "wsg": null
+      },
+      "modularization": {
+        "score": 45,
+        "urgency": "high",
+        "totalTransferBytes": 2124598,
+        "heavyRequestCount": 5,
+        "heavyBytes": 2081924,
+        "heavyRatio": 0.9799143179086114,
+        "heavyRequests": [
+          {
+            "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1041539579:1798621815:7Db2Wx-BBy_YTG_zBCd3LAeTjnpCxBG9gRBwubfqINM/a72019cc8863ed69/CuXWnUoLlP6rzdc8KVCoj1YcG2ev6LuBjI06SrroTvtswlxi2hFQgo4_DQR3Et3LYEU4NbEHGvOyFIi1yQYDIwHu6mkPnsO5jiz_qDZJIBdwJ-aafOvvDp9FrxFZJ6Jodw",
+            "transferSize": 1215757,
+            "resourceType": "xhr",
+            "mimeType": "text/plain",
+            "domain": "challenges.cloudflare.com"
+          },
+          {
+            "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/wjkdh/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Cvz5M4tqcQ6gTHsm3_vcjnwr1bNtPBJnGq9dPCc2aRhqAk2TUthflOwzXrdj9UaLi1jJZjZwvzbpkz4zYVf5GE2Q9TIB2pI1K-7cREPCDmNJaosiUmcoEk2x0ySk-g9TQsAzolKfRq5dY9gVqDZxpmJ0-iTEAEw8KEGjOd-g83hHOLOP",
+            "transferSize": 312661,
+            "resourceType": "document",
+            "mimeType": "text/html",
+            "domain": "challenges.cloudflare.com"
+          },
+          {
+            "url": "https://civicactions.com/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a72019ca29349d4f",
+            "transferSize": 286803,
+            "resourceType": "script",
+            "mimeType": "application/javascript",
+            "domain": "civicactions.com"
+          },
+          {
+            "url": "https://civicactions.com/cdn-cgi/challenge-platform/h/g/fo/241134230:1798621812:wQbb-2eLLrQDZ4eQ-lKL8sfxlJAB97_vGULz9ov9aBw/a72019ca29349d4f/CsQcuktwEMV1c2zOqpMSJwkNe0Jc1HOj_MgymUIDqrTfVIwubvvgT1wxhNqIZdpBiC0XAIfivp0j-wUTtBF3n1XtMi4L-ns4TbldJeCgPtmDzmi0ATvuWF9G_K3bE9sLTg",
+            "transferSize": 135246,
+            "resourceType": "xhr",
+            "mimeType": "text/plain",
+            "domain": "civicactions.com"
+          },
+          {
+            "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1041539579:1798621815:7Db2Wx-BBy_YTG_zBCd3LAeTjnpCxBG9gRBwubfqINM/a72019cc8863ed69/CuXWnUoLlP6rzdc8KVCoj1YcG2ev6LuBjI06SrroTvtswlxi2hFQgo4_DQR3Et3LYEU4NbEHGvOyFIi1yQYDIwHu6mkPnsO5jiz_qDZJIBdwJ-aafOvvDp9FrxFZJ6Jodw",
+            "transferSize": 131457,
+            "resourceType": "xhr",
+            "mimeType": "text/plain",
+            "domain": "challenges.cloudflare.com"
+          }
+        ],
+        "groupedByType": [
+          {
+            "resourceType": "xhr",
+            "count": 3,
+            "transferBytes": 1482460
+          },
+          {
+            "resourceType": "document",
+            "count": 1,
+            "transferBytes": 312661
+          },
+          {
+            "resourceType": "script",
+            "count": 1,
+            "transferBytes": 286803
+          }
+        ],
+        "groupedByOrigin": [
+          {
+            "domain": "challenges.cloudflare.com",
+            "count": 3,
+            "transferBytes": 1659875
+          },
+          {
+            "domain": "civicactions.com",
+            "count": 2,
+            "transferBytes": 422049
+          }
+        ],
+        "onDemandCandidates": [
+          {
+            "title": "Split JavaScript by route or interaction",
+            "urgency": "medium",
+            "estimatedSavingsBytes": 56530,
+            "strategy": "Move non-critical bundles behind route-level or event-driven imports so they are only fetched on demand.",
+            "wsg": {
+              "categoryId": "3",
+              "categoryName": "Web Development",
+              "id": "modularize-bandwidth-heavy-components",
+              "title": "Modularize bandwidth-heavy components",
+              "url": "https://www.w3.org/TR/web-sustainability-guidelines/#modularize-bandwidth-heavy-components",
+              "subheading": "Split large components into smaller, on-demand modules to improve loading efficiency while balancing maintainability and caching performance."
+            }
+          },
+          {
+            "title": "Modularize heavy xhr asset from challenges.cloudflare.com",
+            "urgency": "high",
+            "estimatedSavingsBytes": 1215757,
+            "strategy": "Move this asset behind an explicit interaction, route boundary, or lazy-loading trigger.",
+            "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/1041539579:1798621815:7Db2Wx-BBy_YTG_zBCd3LAeTjnpCxBG9gRBwubfqINM/a72019cc8863ed69/CuXWnUoLlP6rzdc8KVCoj1YcG2ev6LuBjI06SrroTvtswlxi2hFQgo4_DQR3Et3LYEU4NbEHGvOyFIi1yQYDIwHu6mkPnsO5jiz_qDZJIBdwJ-aafOvvDp9FrxFZJ6Jodw",
+            "wsg": {
+              "categoryId": "3",
+              "categoryName": "Web Development",
+              "id": "modularize-bandwidth-heavy-components",
+              "title": "Modularize bandwidth-heavy components",
+              "url": "https://www.w3.org/TR/web-sustainability-guidelines/#modularize-bandwidth-heavy-components",
+              "subheading": "Split large components into smaller, on-demand modules to improve loading efficiency while balancing maintainability and caching performance."
+            }
+          },
+          {
+            "title": "Modularize heavy document asset from challenges.cloudflare.com",
+            "urgency": "high",
+            "estimatedSavingsBytes": 312661,
+            "strategy": "Move this asset behind an explicit interaction, route boundary, or lazy-loading trigger.",
+            "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/wjkdh/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto&cpfb=Cvz5M4tqcQ6gTHsm3_vcjnwr1bNtPBJnGq9dPCc2aRhqAk2TUthflOwzXrdj9UaLi1jJZjZwvzbpkz4zYVf5GE2Q9TIB2pI1K-7cREPCDmNJaosiUmcoEk2x0ySk-g9TQsAzolKfRq5dY9gVqDZxpmJ0-iTEAEw8KEGjOd-g83hHOLOP",
+            "wsg": {
+              "categoryId": "3",
+              "categoryName": "Web Development",
+              "id": "modularize-bandwidth-heavy-components",
+              "title": "Modularize bandwidth-heavy components",
+              "url": "https://www.w3.org/TR/web-sustainability-guidelines/#modularize-bandwidth-heavy-components",
+              "subheading": "Split large components into smaller, on-demand modules to improve loading efficiency while balancing maintainability and caching performance."
+            }
+          },
+          {
+            "title": "Modularize heavy script asset from civicactions.com",
+            "urgency": "high",
+            "estimatedSavingsBytes": 286803,
+            "strategy": "Load this script only on pages or interactions that require it; prefer dynamic import and feature-level bundles.",
+            "url": "https://civicactions.com/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a72019ca29349d4f",
+            "wsg": {
+              "categoryId": "3",
+              "categoryName": "Web Development",
+              "id": "modularize-bandwidth-heavy-components",
+              "title": "Modularize bandwidth-heavy components",
+              "url": "https://www.w3.org/TR/web-sustainability-guidelines/#modularize-bandwidth-heavy-components",
+              "subheading": "Split large components into smaller, on-demand modules to improve loading efficiency while balancing maintainability and caching performance."
+            }
+          }
+        ],
+        "wsg": {
+          "categoryId": "3",
+          "categoryName": "Web Development",
+          "id": "modularize-bandwidth-heavy-components",
+          "title": "Modularize bandwidth-heavy components",
+          "url": "https://www.w3.org/TR/web-sustainability-guidelines/#modularize-bandwidth-heavy-components",
+          "subheading": "Split large components into smaller, on-demand modules to improve loading efficiency while balancing maintainability and caching performance."
+        }
+      },
+      "findings": [
+        {
+          "auditId": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "description": "Reduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/).",
+          "score": 0,
+          "displayValue": "Est savings of 55 KiB",
+          "impact": "high",
+          "assessor": "script",
+          "issueTemplate": "## Improve Reduce unused JavaScript\n\n- Lighthouse audit: unused-javascript\n- Current value: Est savings of 55 KiB\n\n### Why this matters\nReduce unused JavaScript and defer loading scripts until they are required to decrease bytes consumed by network activity. [Learn how to reduce unused JavaScript](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript/).\n\n### Definition of done\n- [ ] Metric improves in Lighthouse on key templates\n- [ ] Changes documented in release notes\n- [ ] Re-scan confirms improvement"
+        },
+        {
+          "auditId": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
+          "score": 0.86,
+          "displayValue": "2.7 s",
+          "impact": "medium",
+          "wsg": {
+            "categoryId": "3",
+            "categoryName": "Web Development",
+            "id": "set-goals-based-on-performance-and-energy-impact",
+            "title": "Set goals based on performance and energy impact",
+            "url": "https://www.w3.org/TR/web-sustainability-guidelines/#set-goals-based-on-performance-and-energy-impact",
+            "subheading": "Define performance and environmental targets, and design content with awareness of the relative energy and processing cost."
+          },
+          "assessor": "script",
+          "issueTemplate": "## Improve Largest Contentful Paint\n\n- Lighthouse audit: largest-contentful-paint\n- Current value: 2.7 s\n- WSG guideline: set-goals-based-on-performance-and-energy-impact Set goals based on performance and energy impact\n- WSG link: https://www.w3.org/TR/web-sustainability-guidelines/#set-goals-based-on-performance-and-energy-impact\n\n### Why this matters\nLargest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)\n\n### Definition of done\n- [ ] Metric improves in Lighthouse on key templates\n- [ ] Changes documented in release notes\n- [ ] Re-scan confirms improvement"
+        }
+      ]
+    }
+  ]
+}
